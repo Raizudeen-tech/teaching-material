@@ -1,4 +1,16 @@
 name = "Alice"
+age = 20
+
+print("Name: " + name)
+print("Age: " + str(age))  # Convert int to string
+
+# Output:
+# Name: Alice
+# Age: 20
+# Note: + only works with strings. If you try "Age: " + age, you'll get a TypeError.
+
+
+name = "Alice"
 age = 25
 message = "My name is {} and I am {} years old.".format(name, age)
 print(message)
@@ -9,7 +21,7 @@ print(f"{price:.2f}")      # 1234.57
 name = "Alice"
 age = 25
 print(f"{name=}, {age=}")
-
+print("Name:", name, ", Age:", age)
 
 # List
 lst = list(map(int, input("Enter list values: ").split()))
