@@ -1,0 +1,38 @@
+/* ==========================================
+   Solution 2: Mobile First
+   ========================================== */
+
+body { margin: 0; font-family: sans-serif; }
+
+.hero {
+    background: coral;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/* Mobile-first approach */
+.features {
+    display: flex;
+    flex-direction: column; /* Stack vertically on mobile */
+    gap: 20px;
+    padding: 20px;
+}
+
+.feature {
+    background: #f4f4f4;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+/* Progressive enhancement for larger screens */
+@media (min-width: 768px) {
+    .features {
+        flex-direction: row; /* Side-by-side on desktop */
+    }
+    
+    .feature {
+        flex: 1; /* Make columns take equal space */
+    }
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>04 Traversing the DOM</title>
+    <style>
+        .highlight { border: 2px solid red; background-color: yellow; }
+        ul { border: 1px solid black; padding: 20px; }
+        li { margin: 5px; padding: 5px; border: 1px dashed gray; }
+    </style>
+</head>
+<body>
+    <!-- ==========================================
+         Example 4: Traversing the DOM
+         Moving up, down, and sideways in the DOM tree
+         ========================================== -->
+    <h1>DOM Traversal</h1>
+    
+    <div class="container">
+        <ul id="list">
+            <li>Item 1</li>
+            <li id="middle">Item 2 (Middle)</li>
+            <li>Item 3</li>
+        </ul>
+    </div>
+    
+    <button onclick="highlightParent()">Highlight Parent</button>
+    <button onclick="highlightChildren()">Highlight Children</button>
+    <button onclick="highlightSiblings()">Highlight Siblings of Middle</button>
+
+    <script>
+        const list = document.getElementById('list');
+        const middleItem = document.getElementById('middle');
+
+        function clearHighlights() {
+            document.querySelectorAll('*').forEach(el => el.classList.remove('highlight'));
+        }
+
+        // ----------------------------------------
+        // parentElement
+        // ----------------------------------------
+        function highlightParent() {
+            clearHighlights();
+            // Go up one level
+            middleItem.parentElement.classList.add('highlight');
+        }
+
+        // ----------------------------------------
+        // children
+        // ----------------------------------------
+        function highlightChildren() {
+            clearHighlights();
+            // Access all child elements
+            const children = list.children;
+            for(let i = 0; i < children.length; i++) {
+                children[i].classList.add('highlight');
+            }
+        }
+
+        // ----------------------------------------
+        // nextElementSibling / previousElementSibling
+        // ----------------------------------------
+        function highlightSiblings() {
+            clearHighlights();
+            // Go sideways
+            if (middleItem.previousElementSibling) {
+                middleItem.previousElementSibling.classList.add('highlight');
+            }
+            if (middleItem.nextElementSibling) {
+                middleItem.nextElementSibling.classList.add('highlight');
+            }
+        }
+        
+        // 🎉 Congratulations! You know how to navigate the DOM tree!
+    </script>
+</body>
+</html>

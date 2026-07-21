@@ -1,0 +1,51 @@
+<!-- 
+========================================================================
+Example 3: Block vs Inline Elements
+This file visually demonstrates how block and inline elements behave.
+We use a bit of inline CSS (borders/colors) just to make it obvious!
+======================================================================== 
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Block vs Inline</title>
+</head>
+<body>
+
+    <h2>Block-Level Elements</h2>
+    <p>Block elements take up the full width available and push everything else to a new line.</p>
+
+    <!-- Divs are generic block containers -->
+    <div style="border: 2px solid red; background-color: #ffcccc;">
+        I am a block element (&lt;div&gt;). Notice how my red border stretches all the way across the page!
+    </div>
+    
+    <p style="border: 2px solid red; background-color: #ffcccc;">
+        I am also a block element (&lt;p&gt;). I started on a new line!
+    </p>
+
+    <hr> <!-- A horizontal rule (line) to separate sections -->
+
+    <h2>Inline Elements</h2>
+    <p>Inline elements only take up as much space as their content. They sit side-by-side.</p>
+
+    <!-- Spans are generic inline containers -->
+    <span style="border: 2px solid blue; background-color: #cce0ff;">
+        I am an inline element (&lt;span&gt;).
+    </span>
+    
+    <span style="border: 2px solid blue; background-color: #cce0ff;">
+        I am also an inline element (&lt;span&gt;). We sit next to each other!
+    </span>
+
+    <p>
+        You can also put inline elements <strong style="border: 2px solid green;">inside</strong> block elements safely. 
+        Links like <a href="#" style="border: 2px solid purple;">this one</a> are inline too!
+    </p>
+
+</body>
+</html>
+
+<!-- 🎉 Now you can see how elements stack vs how they flow! -->

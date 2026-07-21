@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Solution 03: Profile Card</title>
+    <style>
+        .card { border: 1px solid #ccc; padding: 20px; width: 300px; border-radius: 8px; transition: 0.3s; }
+        .dark-mode { background-color: #333; color: white; border-color: #555; }
+    </style>
+</head>
+<body>
+    <!-- ==========================================
+         Solution: Profile Card
+         ========================================== -->
+    <div id="profile-card" class="card">
+        <h2>Profile</h2>
+        <p><strong>Name:</strong> <span id="name-display"></span></p>
+        <p><strong>Age:</strong> <span id="age-display"></span></p>
+        <p><strong>City:</strong> <span id="city-display"></span></p>
+        <p><strong>Hobby:</strong> <span id="hobby-display"></span></p>
+        <button id="theme-toggle">Toggle Dark Mode</button>
+    </div>
+
+    <script>
+        const userData = {
+            name: "Alex Smith",
+            age: 28,
+            city: "New York",
+            hobby: "Photography"
+        };
+
+        // Populate data
+        document.getElementById('name-display').textContent = userData.name;
+        document.getElementById('age-display').textContent = userData.age;
+        document.getElementById('city-display').textContent = userData.city;
+        document.getElementById('hobby-display').textContent = userData.hobby;
+
+        // Dark mode toggle
+        const toggleBtn = document.getElementById('theme-toggle');
+        const card = document.getElementById('profile-card');
+
+        toggleBtn.onclick = function() {
+            card.classList.toggle('dark-mode');
+        };
+    </script>
+</body>
+</html>

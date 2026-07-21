@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Accessibility Basics</title>
+</head>
+<body>
+    <!-- ==========================================
+         Example 3: Accessibility
+         Demonstrating key accessibility practices
+         ========================================== -->
+
+    <header>
+        <h1>Accessible Web Page</h1>
+    </header>
+
+    <main>
+        <!-- 1. Proper Heading Hierarchy 
+             Notice how we go from h1 -> h2 -> h3, without skipping! -->
+        <h2>Images</h2>
+        
+        <!-- 2. Alt Text 
+             Crucial for visually impaired users and when images fail to load -->
+        <img src="placeholder.jpg" alt="A fluffy golden retriever puppy playing in the grass">
+
+        <h2>Forms</h2>
+        <form action="/submit">
+            <!-- 3. Explicit Labels 
+                 Connecting a label to an input using the 'for' and 'id' attributes -->
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username">
+            
+            <!-- 4. ARIA Labels 
+                 Adding extra context for screen readers when visible text isn't enough -->
+            <button type="submit" aria-label="Submit the user registration form">Go!</button>
+        </form>
+    </main>
+    
+    <!-- 🎉 Now our page is much more usable for everyone! -->
+</body>
+</html>

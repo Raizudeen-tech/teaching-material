@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Solution 01: Interactive Counter</title>
+    <style>
+        .counter-display { font-size: 48px; font-weight: bold; margin: 20px 0; }
+        button { font-size: 20px; padding: 10px 20px; margin-right: 10px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>Counter</h1>
+    <div class="counter-display" id="display">0</div>
+    
+    <button id="btn-increment">+</button>
+    <button id="btn-decrement">-</button>
+    <button id="btn-reset">Reset</button>
+
+    <script>
+        const display = document.getElementById('display');
+        const btnInc = document.getElementById('btn-increment');
+        const btnDec = document.getElementById('btn-decrement');
+        const btnRes = document.getElementById('btn-reset');
+        
+        let count = 0;
+        
+        btnInc.addEventListener('click', () => {
+            count++;
+            display.textContent = count;
+        });
+        
+        btnDec.addEventListener('click', () => {
+            count--;
+            display.textContent = count;
+        });
+        
+        btnRes.addEventListener('click', () => {
+            count = 0;
+            display.textContent = count;
+        });
+    </script>
+</body>
+</html>

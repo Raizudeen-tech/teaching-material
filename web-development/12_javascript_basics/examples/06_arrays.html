@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Arrays</title>
+</head>
+<body>
+    <!-- ==========================================
+         Example 6: Arrays
+         Storing lists of data.
+         ========================================== -->
+    <h1>Arrays (Check Console)</h1>
+
+    <script>
+        // --- 1. Creating and Accessing ---
+        let fruits = ["Apple", "Banana", "Cherry"];
+        console.log("All fruits:", fruits);
+        
+        // Accessing elements (0-indexed)
+        console.log("First fruit:", fruits[0]); // Apple
+        console.log("Total fruits:", fruits.length); // 3
+
+        // --- 2. Array Methods (Modifying) ---
+        // Add to the end
+        fruits.push("Date");
+        
+        // Remove from the end
+        let removedFruit = fruits.pop();
+        console.log("Removed:", removedFruit); // Date
+        
+        // Add to the beginning
+        fruits.unshift("Mango");
+        
+        // Remove from the beginning
+        fruits.shift(); 
+        
+        console.log("Modified fruits:", fruits); // ["Apple", "Banana", "Cherry"]
+
+        // --- 3. Iterating (Looping) over Arrays ---
+        
+        // Method A: Traditional for loop
+        console.log("\\nTraditional For Loop:");
+        for (let i = 0; i < fruits.length; i++) {
+            console.log(`Fruit at index ${i} is ${fruits[i]}`);
+        }
+
+        // Method B: for...of loop (Modern, cleaner)
+        console.log("\\nFor...Of Loop:");
+        for (let fruit of fruits) {
+            console.log(`I love ${fruit}s!`);
+        }
+
+        // --- 4. Useful Array Methods ---
+        let numbers = [10, 20, 30, 40, 50];
+        
+        // indexOf: Find where an item is
+        console.log("Index of 30:", numbers.indexOf(30)); // 2
+        
+        // includes: Check if an item exists (returns true/false)
+        console.log("Has 100?", numbers.includes(100)); // false
+    </script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display Property Example</title>
+    <link rel="stylesheet" href="02_display.css">
+</head>
+<body>
+    <!-- 
+    ========================================================================
+    Example 2: The Display Property
+    Demonstrating block, inline, inline-block, and none.
+    ========================================================================
+    -->
+
+    <h2>1. Block Level Elements</h2>
+    <p>Block elements take up the full width and start on a new line.</p>
+    <div class="demo-box display-block">Block 1</div>
+    <div class="demo-box display-block">Block 2</div>
+
+    <hr>
+
+    <h2>2. Inline Elements</h2>
+    <p>Inline elements sit side-by-side and only take up necessary width. Width/Height properties are ignored.</p>
+    <span class="demo-box display-inline">Inline 1</span>
+    <span class="demo-box display-inline">Inline 2</span>
+    <span class="demo-box display-inline">Inline 3</span>
+
+    <hr>
+
+    <h2>3. Inline-Block Elements</h2>
+    <p>Inline-block sits side-by-side LIKE inline, but you CAN set width/height LIKE block!</p>
+    <div class="demo-box display-inline-block">Inline-Block 1</div>
+    <div class="demo-box display-inline-block">Inline-Block 2</div>
+    <div class="demo-box display-inline-block">Inline-Block 3</div>
+
+    <hr>
+
+    <h2>4. Display None</h2>
+    <p>The element below this paragraph has `display: none;` and is completely removed from the layout.</p>
+    <div class="demo-box display-none">You cannot see me!</div>
+    <p>The element was supposed to be right above this text.</p>
+
+    <!-- 🎉 Congratulations! You understand display types! -->
+</body>
+</html>

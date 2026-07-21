@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Non-Semantic HTML Example</title>
+</head>
+<body>
+    <!-- ==========================================
+         Example 1: Non-Semantic HTML
+         This is the "wrong" way. We are using generic 
+         <div> and <span> tags for everything. 
+         This makes it hard for screen readers and search 
+         engines to understand the page structure!
+         ========================================== -->
+
+    <div class="header">
+        <div class="logo">My Awesome Blog</div>
+        <div class="navigation">
+            <span><a href="#">Home</a></span>
+            <span><a href="#">About</a></span>
+            <span><a href="#">Contact</a></span>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="blog-post">
+            <div class="title" style="font-size: 2em; font-weight: bold;">Why Semantic HTML Matters</div>
+            <div class="author">By Jane Doe</div>
+            <div class="content">
+                Semantic HTML is important because...
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        Copyright 2024
+    </div>
+    
+    <!-- 🎉 Notice how hard it is to tell what each part is without looking at the class names? -->
+</body>
+</html>

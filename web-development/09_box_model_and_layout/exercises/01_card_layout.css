@@ -1,0 +1,81 @@
+/* 
+========================================================================
+Exercise 1: Card Layout (Easy)
+
+Instructions:
+1. Apply a universal selector (*) and set box-sizing to border-box.
+2. Style the .product-card:
+   - Give it a width of 300px.
+   - Center it on the page using margin.
+   - Add a 1px solid lightgray border.
+   - Add a 10px border-radius.
+   - Hide any overflow (so the image top corners get rounded).
+3. Style the .product-info:
+   - Add 20px padding on all sides.
+4. Style the .product-price:
+   - Make it a block-level element.
+   - Add some margin to the bottom.
+   - Make the text bold and green.
+5. Style the .buy-btn:
+   - Make it display as a block element.
+   - Make it 100% width.
+   - Add padding.
+   - Style the background color and remove the border.
+========================================================================
+*/
+
+/* 1. Universal box-sizing setup */
+/* YOUR CODE HERE */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    padding-top: 50px;
+}
+
+/* 2. The Card Container */
+.product-card {
+    background-color: white;
+    /* YOUR CODE HERE */
+}
+
+/* Make image fit the card */
+.product-image {
+    width: 100%;
+    display: block;
+}
+
+/* 3. The Content Area inside the card */
+.product-info {
+    /* YOUR CODE HERE */
+}
+
+.product-title {
+    margin-top: 0;
+    font-size: 1.5rem;
+}
+
+.product-desc {
+    color: #666;
+    line-height: 1.4;
+}
+
+/* 4. The Price Tag */
+.product-price {
+    /* YOUR CODE HERE */
+}
+
+/* 5. The Button */
+.buy-btn {
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    /* YOUR CODE HERE */
+}
+
+.buy-btn:hover {
+    background-color: #0056b3;
+}
+
+/* 🎉 Congratulations when it looks like a modern product card! */

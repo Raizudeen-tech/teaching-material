@@ -1,0 +1,73 @@
+/* ==========================================
+   Example 2: CSS Selectors
+   Demonstrating different ways to target elements.
+   ========================================== */
+
+/* 1. ELEMENT SELECTOR
+   Targets ALL <h1> tags */
+h1, h2 {
+    color: navy;
+    font-family: sans-serif;
+}
+
+/* 2. CLASS SELECTOR (uses a dot .)
+   Targets anything with class="box" */
+.box {
+    border: 1px solid black;
+    padding: 10px;
+    margin: 5px;
+    background-color: #eee;
+}
+
+/* Targets specifically class="highlight" */
+.highlight {
+    background-color: yellow;
+    font-weight: bold;
+}
+
+/* 3. ID SELECTOR (uses a hash #)
+   Targets exactly one element with id="unique-box" */
+#unique-box {
+    background-color: purple;
+    color: white;
+    padding: 20px;
+    border-radius: 5px; /* rounded corners */
+}
+
+/* 4. DESCENDANT SELECTOR (Space)
+   Targets ANY <p> that is inside .parent */
+.parent p {
+    color: gray;
+}
+
+/* 5. CHILD SELECTOR (>)
+   Targets ONLY <p> that is a DIRECT child of .parent */
+.parent > p {
+    color: red;
+    font-size: 1.2em;
+}
+
+/* 6. PSEUDO-CLASSES (:)
+   Targets a specific state of an element */
+.hover-link {
+    display: inline-block;
+    padding: 10px;
+    background-color: lightblue;
+    text-decoration: none;
+    color: black;
+    transition: background-color 0.3s;
+}
+
+.hover-link:hover {
+    background-color: darkblue;
+    color: white;
+}
+
+/* Targets specific children in a list */
+li:first-child {
+    font-weight: bold;
+}
+
+li:last-child {
+    color: red;
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Basics</title>
+    <link rel="stylesheet" href="01_flexbox_basics.css">
+</head>
+<body>
+    <!-- 
+    ========================================================================
+    Example 1: Flexbox Basics
+    Demonstrating direction, alignment, and gap.
+    ========================================================================
+    -->
+
+    <h2>1. Default Flexbox (Row)</h2>
+    <div class="flex-container default-flex">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+    </div>
+
+    <h2>2. Justify Content (Main Axis: Row)</h2>
+    <p>Space-between distributes extra space between the items.</p>
+    <div class="flex-container justify-space-between">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+    </div>
+
+    <h2>3. Align Items (Cross Axis: Vertical here)</h2>
+    <p>Center aligns items vertically in this row.</p>
+    <div class="flex-container align-center">
+        <div class="box box-small">Small</div>
+        <div class="box box-large">Large</div>
+        <div class="box">Normal</div>
+    </div>
+
+    <h2>4. Flex Direction (Column) & Gap</h2>
+    <p>Items stack vertically. Gap adds space between them.</p>
+    <div class="flex-container column-flex">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+    </div>
+
+    <h2>5. The Ultimate Centering Trick</h2>
+    <p>Using Flexbox to center an item perfectly horizontally AND vertically.</p>
+    <div class="flex-container perfect-center">
+        <div class="box">Center!</div>
+    </div>
+
+    <!-- 🎉 Congratulations! Flexbox is awesome! -->
+</body>
+</html>

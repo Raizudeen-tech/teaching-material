@@ -1,0 +1,85 @@
+<!-- 
+========================================================================
+Example 2: How Pages Work (HTML + CSS + JS)
+This file demonstrates how the three core languages of the web work
+together in a single file. 
+- HTML provides the structure (the button, the text)
+- CSS provides the style (colors, layout)
+- JavaScript provides the behavior (what happens when clicked)
+======================================================================== 
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML, CSS, and JS Together</title>
+
+    <!-- 
+      CSS GOES HERE 
+      We use the <style> tag to write CSS directly inside our HTML file.
+      This gives our page colors and visual appeal. (The "Paint")
+    -->
+    <style>
+        /* This styles the 'body' of our page */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff; /* A light blue color */
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        /* This styles the 'h1' heading */
+        h1 {
+            color: #333333;
+        }
+
+        /* This styles our button */
+        button {
+            background-color: #007bff; /* Blue button */
+            color: white; /* White text on button */
+            padding: 10px 20px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* This changes the button color when you hover over it */
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 
+      HTML GOES HERE 
+      This is the structure and actual content. (The "Skeleton")
+    -->
+    <h1>The Three Pillars of the Web</h1>
+    <p>This page is structured with HTML, styled with CSS, and has behavior powered by JavaScript.</p>
+    
+    <!-- We give this button an 'id' so JavaScript can find it later -->
+    <button id="myButton">Click me for a surprise!</button>
+
+    <!-- 
+      JAVASCRIPT GOES HERE 
+      We use the <script> tag to write JS. 
+      This makes the page interactive. (The "Muscles/Brain")
+    -->
+    <script>
+        // 1. Find the button in our HTML using its ID
+        const theButton = document.getElementById('myButton');
+
+        // 2. Tell the button what to do when it is clicked
+        theButton.onclick = function() {
+            // An alert is a small popup box in the browser
+            alert('Hello! JavaScript is working!');
+        };
+    </script>
+
+</body>
+</html>
+
+<!-- 🎉 You've now seen HTML, CSS, and JS working in harmony! -->

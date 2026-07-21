@@ -1,0 +1,48 @@
+/* ==========================================
+   Example 3: Responsive Cards CSS
+   ========================================== */
+
+body {
+    font-family: sans-serif;
+    padding: 20px;
+    background-color: #f1f2f6;
+}
+
+.card-grid {
+    display: flex;
+    flex-wrap: wrap; /* Important: allow wrapping */
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    
+    /* Mobile-first: 100% width */
+    width: 100%;
+    box-sizing: border-box; /* Include padding in width calculation */
+}
+
+/* ------------------------------------------ */
+/* Tablet Breakpoint                          */
+/* ------------------------------------------ */
+@media (min-width: 768px) {
+    .card {
+        /* 2 columns: 50% width minus half the gap */
+        width: calc(50% - 10px); 
+    }
+}
+
+/* ------------------------------------------ */
+/* Desktop Breakpoint                         */
+/* ------------------------------------------ */
+@media (min-width: 1024px) {
+    .card {
+        /* 3 columns: 33.33% width minus proportional gap */
+        width: calc(33.333% - 13.333px); 
+    }
+}

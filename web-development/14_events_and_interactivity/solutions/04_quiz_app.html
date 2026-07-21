@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Solution 04: Quiz App</title>
+    <style>
+        .question { margin-bottom: 20px; font-weight: bold; }
+        .options { margin-bottom: 20px; }
+        #result { font-size: 24px; font-weight: bold; margin-top: 20px; color: green; }
+    </style>
+</head>
+<body>
+    <h1>Mini Quiz</h1>
+    
+    <form id="quiz-form">
+        <div class="question">1. What is the capital of France?</div>
+        <div class="options">
+            <label><input type="radio" name="q1" value="London"> London</label><br>
+            <label><input type="radio" name="q1" value="Paris"> Paris</label><br>
+            <label><input type="radio" name="q1" value="Berlin"> Berlin</label>
+        </div>
+
+        <div class="question">2. What is 2 + 2?</div>
+        <div class="options">
+            <label><input type="radio" name="q2" value="3"> 3</label><br>
+            <label><input type="radio" name="q2" value="4"> 4</label><br>
+            <label><input type="radio" name="q2" value="5"> 5</label>
+        </div>
+
+        <button type="submit">Submit Quiz</button>
+    </form>
+    
+    <div id="result"></div>
+
+    <script>
+        const form = document.getElementById('quiz-form');
+        const resultDiv = document.getElementById('result');
+        
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            let score = 0;
+            const q1Answer = form.elements['q1'].value;
+            const q2Answer = form.elements['q2'].value;
+            
+            if (q1Answer === 'Paris') score++;
+            if (q2Answer === '4') score++;
+            
+            resultDiv.textContent = `You scored ${score} out of 2!`;
+        });
+    </script>
+</body>
+</html>

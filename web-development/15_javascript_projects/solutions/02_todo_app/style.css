@@ -1,0 +1,54 @@
+body {
+    font-family: sans-serif;
+    background: #e9ecef;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+.todo-container {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 350px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.input-group {
+    display: flex;
+    margin-bottom: 10px;
+}
+input[type="text"] {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px 0 0 4px;
+}
+button {
+    padding: 8px 15px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+ul {
+    list-style: none;
+    padding: 0;
+}
+li {
+    background: #f8f9fa;
+    padding: 10px;
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 4px;
+}
+.completed {
+    text-decoration: line-through;
+    color: #888;
+}
+.delete-btn {
+    background: #dc3545;
+    border-radius: 4px;
+    font-size: 12px;
+}

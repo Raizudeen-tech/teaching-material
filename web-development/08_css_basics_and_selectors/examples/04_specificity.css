@@ -1,0 +1,42 @@
+/* ==========================================
+   Example 4: Specificity & The Cascade
+   ========================================== */
+
+/* 1. SPECIFICITY POINTS
+   Element: 1 point
+   Class:   10 points
+   ID:      100 points
+   Inline:  1000 points
+*/
+
+/* Element Selector: 1 point */
+p {
+    color: black;
+}
+
+/* Class Selector: 10 points (Overrides element!) */
+.special-text {
+    color: green;
+}
+
+/* ID Selector: 100 points (Overrides class!) */
+#super-special {
+    color: red; 
+}
+/* The text will be RED because ID wins! */
+
+
+/* 2. THE CASCADE
+   If specificity is EXACTLY equal, the rule written LAST wins.
+*/
+
+.box {
+    background-color: yellow;
+    padding: 20px;
+    border: 2px solid black;
+}
+
+/* This rule is written lower in the file, so it overwrites the yellow! */
+.box {
+    background-color: lightblue;
+}

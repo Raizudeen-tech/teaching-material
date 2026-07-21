@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 03: Form Validator</title>
+    <style>
+        body { font-family: sans-serif; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; }
+        .error { color: red; font-size: 0.9em; display: none; }
+        input { padding: 8px; width: 250px; }
+        .is-invalid { border: 2px solid red; }
+    </style>
+</head>
+<body>
+    <!-- ==========================================
+         Exercise 3: Form Validator (Hard)
+         Instructions:
+         1. Listen for form submit. Prevent default behavior!
+         2. Validate Email: must contain '@'.
+         3. Validate Password: must be at least 8 characters.
+         4. Validate Confirm: must exactly match Password.
+         5. Show/hide error messages accordingly.
+         ========================================== -->
+    <h2>Register</h2>
+    <form id="reg-form">
+        
+        <div class="form-group">
+            <label>Email:</label>
+            <input type="text" id="email">
+            <div id="email-err" class="error">Must contain an @ symbol.</div>
+        </div>
+
+        <div class="form-group">
+            <label>Password:</label>
+            <input type="password" id="pass">
+            <div id="pass-err" class="error">Must be at least 8 chars.</div>
+        </div>
+
+        <div class="form-group">
+            <label>Confirm Password:</label>
+            <input type="password" id="confirm">
+            <div id="confirm-err" class="error">Passwords do not match.</div>
+        </div>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <script>
+        // YOUR CODE HERE
+        
+    </script>
+</body>
+</html>

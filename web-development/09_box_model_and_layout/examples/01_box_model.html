@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model Example</title>
+    <link rel="stylesheet" href="01_box_model.css">
+</head>
+<body>
+    <!-- 
+    ========================================================================
+    Example 1: The Box Model and box-sizing
+    This example shows the difference between the default content-box sizing
+    and the more intuitive border-box sizing.
+    ========================================================================
+    -->
+
+    <h2>1. Default Box Model (content-box)</h2>
+    <p>Notice how this box is larger than 200px wide because padding and borders are added on top of the 200px content width.</p>
+    <div class="box content-box-example">
+        Content Area
+    </div>
+
+    <hr>
+
+    <h2>2. Better Box Model (border-box)</h2>
+    <p>This box is exactly 200px wide. The padding and borders shrink the content area to fit inside the 200px width.</p>
+    <div class="box border-box-example">
+        Content Area
+    </div>
+
+    <!-- 🎉 Congratulations! You've seen the box model in action! -->
+</body>
+</html>

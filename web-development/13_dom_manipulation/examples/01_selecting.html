@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>01 Selecting Elements</title>
+    <style>
+        .box { width: 100px; height: 100px; margin: 10px; display: inline-block; background: lightgray; }
+        .highlight { border: 3px solid red; }
+    </style>
+</head>
+<body>
+    <!-- ==========================================
+         Example 1: Selecting Elements
+         Demonstrating different ways to grab HTML elements in JS
+         ========================================== -->
+    <h1 id="main-title">Selecting DOM Elements</h1>
+    <p class="description">This is a paragraph description.</p>
+    
+    <div id="box-container">
+        <div class="box item">Box 1</div>
+        <div class="box item">Box 2</div>
+        <div class="box item">Box 3</div>
+    </div>
+    
+    <script>
+        // ----------------------------------------
+        // 1. getElementById() - Selects by ID
+        // ----------------------------------------
+        const title = document.getElementById('main-title');
+        console.log("getElementById:", title);
+        title.style.color = 'blue'; // Change color to prove we selected it
+
+        // ----------------------------------------
+        // 2. querySelector() - Selects FIRST match using CSS selector
+        // ----------------------------------------
+        const firstBox = document.querySelector('.box');
+        console.log("querySelector:", firstBox);
+        firstBox.classList.add('highlight'); // Add border to first box
+
+        // ----------------------------------------
+        // 3. querySelectorAll() - Selects ALL matches (NodeList)
+        // ----------------------------------------
+        const allBoxes = document.querySelectorAll('.box');
+        console.log("querySelectorAll:", allBoxes);
+        
+        // ----------------------------------------
+        // 4. getElementsByClassName() - Selects by class name (HTMLCollection)
+        // ----------------------------------------
+        const items = document.getElementsByClassName('item');
+        console.log("getElementsByClassName:", items);
+        
+        // ----------------------------------------
+        // 5. getElementsByTagName() - Selects by HTML tag (HTMLCollection)
+        // ----------------------------------------
+        const paragraphs = document.getElementsByTagName('p');
+        console.log("getElementsByTagName:", paragraphs);
+        
+        // 🎉 Congratulations! You've learned how to select elements!
+    </script>
+</body>
+</html>

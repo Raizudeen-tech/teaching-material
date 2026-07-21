@@ -1,0 +1,56 @@
+/* ==========================================
+   Example 4: CSS Variables CSS
+   ========================================== */
+
+/* Define variables on the :root (html element) */
+:root {
+    --primary-color: #0984e3;
+    --secondary-color: #d63031;
+    --bg-color: #dfe6e9;
+    --text-color: #2d3436;
+    --spacing-unit: 16px;
+    --border-radius: 4px;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: sans-serif;
+    margin: 0;
+}
+
+.main-header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: calc(var(--spacing-unit) * 2); /* Using math with variables! */
+    text-align: center;
+}
+
+.content {
+    padding: var(--spacing-unit);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.btn {
+    background-color: var(--primary-color);
+    color: white;
+    padding: var(--spacing-unit);
+    border: none;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.btn-secondary {
+    background-color: var(--secondary-color);
+}
+
+/* The beauty of variables: easily change themes with a media query! */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-color: #2d3436;
+        --text-color: #dfe6e9;
+        --primary-color: #74b9ff; /* Lighter blue for dark mode */
+    }
+}

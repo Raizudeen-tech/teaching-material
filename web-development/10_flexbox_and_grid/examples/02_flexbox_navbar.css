@@ -1,0 +1,80 @@
+/* 
+========================================================================
+Example 2: Real-World Flexbox Navbar
+========================================================================
+*/
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+}
+
+/* --- THE NAVBAR (Main Flex Container) --- */
+.navbar {
+    display: flex;
+    justify-content: space-between; /* Spreads out Logo, Links, and Actions */
+    align-items: center; /* Vertically centers everything */
+    
+    background-color: #2c3e50;
+    padding: 15px 30px;
+    color: white;
+}
+
+/* Logo styling */
+.logo a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* --- THE LINKS (Nested Flex Container) --- */
+.nav-links {
+    display: flex;
+    gap: 20px; /* Space between links */
+    list-style: none; /* Removes bullet points */
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #3498db;
+}
+
+/* --- THE ACTIONS (Another Nested Flex Container) --- */
+.nav-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    padding: 8px 15px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.login-btn {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+}
+
+.signup-btn {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.content {
+    padding: 40px;
+    text-align: center;
+}

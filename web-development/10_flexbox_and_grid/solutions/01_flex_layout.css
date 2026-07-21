@@ -1,0 +1,36 @@
+/* 
+========================================================================
+Sample Solution 1: Flex Layout
+========================================================================
+*/
+
+body {
+    font-family: sans-serif;
+    padding: 40px;
+    background-color: #f4f4f4;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* 1. The Container */
+.card-container {
+    /* Solution */
+    display: flex;
+    justify-content: space-around; /* Or space-evenly / space-between */
+    gap: 20px;
+}
+
+/* 2. The Items */
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    
+    /* Solution */
+    flex: 1; /* Shorthand that lets them grow and shrink equally */
+    /* OR: flex-basis: 30%; */
+}

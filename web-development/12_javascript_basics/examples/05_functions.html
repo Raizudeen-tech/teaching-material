@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Functions</title>
+</head>
+<body>
+    <!-- ==========================================
+         Example 5: Functions
+         Reusable blocks of code.
+         ========================================== -->
+    <h1>Functions (Check Console)</h1>
+
+    <script>
+        // --- 1. Function Declaration ---
+        // A basic function that takes no parameters
+        function sayHello() {
+            console.log("Hello there!");
+        }
+        sayHello(); // Calling (executing) the function
+
+        // --- 2. Parameters & Arguments ---
+        // 'name' is a parameter (placeholder)
+        function greetUser(name) {
+            console.log(`Welcome, ${name}!`);
+        }
+        greetUser("Alice"); // "Alice" is the argument (actual value)
+        greetUser("Bob");
+
+        // --- 3. Return Values ---
+        // Functions can calculate a value and send it back
+        function addNumbers(a, b) {
+            let sum = a + b;
+            return sum; // Send the result back to where it was called
+            // console.log("This will never run!"); // Code after return is ignored
+        }
+
+        let result = addNumbers(5, 7);
+        console.log(`The sum is: ${result}`);
+
+        // --- 4. Arrow Functions (Modern ES6+) ---
+        // A shorter, more modern way to write functions
+        const multiply = (x, y) => {
+            return x * y;
+        };
+        
+        // If it's just one line returning something, it can be even shorter!
+        const square = x => x * x;
+
+        console.log("Multiply (Arrow):", multiply(4, 5));
+        console.log("Square (Arrow):", square(6));
+    </script>
+</body>
+</html>

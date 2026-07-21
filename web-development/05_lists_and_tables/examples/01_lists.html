@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Lists Example</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; margin: 20px; }
+        .example-section { border: 1px solid #ccc; padding: 15px; margin-bottom: 20px; border-radius: 5px; }
+    </style>
+</head>
+<body>
+
+    <!-- =====================================================================
+         HTML Lists Example
+         This file demonstrates the different types of lists available in HTML.
+         ===================================================================== -->
+
+    <h1>Understanding HTML Lists</h1>
+
+    <!-- ----------------------------------------------------------------- -->
+    <!-- Example 1: Unordered Lists (Bullet Points) -->
+    <!-- ----------------------------------------------------------------- -->
+    <div class="example-section">
+        <h2>Unordered Lists (<ul>)</h2>
+        <p>Used when the order of items does not matter.</p>
+        
+        <!-- The <ul> tag creates the unordered list -->
+        <ul>
+            <!-- Each item in the list is wrapped in an <li> (list item) tag -->
+            <li>Apples</li>
+            <li>Bananas</li>
+            <li>Oranges</li>
+        </ul>
+
+        <p>You can change the bullet style using CSS `list-style-type`:</p>
+        <ul style="list-style-type: square;">
+            <li>Milk</li>
+            <li>Bread</li>
+            <li>Eggs</li>
+        </ul>
+    </div>
+
+    <!-- ----------------------------------------------------------------- -->
+    <!-- Example 2: Ordered Lists (Numbers/Letters) -->
+    <!-- ----------------------------------------------------------------- -->
+    <div class="example-section">
+        <h2>Ordered Lists (<ol>)</h2>
+        <p>Used when the sequence or order of items is important.</p>
+        
+        <!-- The <ol> tag creates the ordered list -->
+        <ol>
+            <li>Wake up</li>
+            <li>Brush teeth</li>
+            <li>Eat breakfast</li>
+        </ol>
+
+        <p>You can change the numbering type using the `type` attribute:</p>
+        <!-- type="A" for uppercase letters, "a" for lowercase, "I" for uppercase Roman, "i" for lowercase Roman -->
+        <ol type="A">
+            <li>Plan the project</li>
+            <li>Write the code</li>
+            <li>Test the code</li>
+        </ol>
+    </div>
+
+    <!-- ----------------------------------------------------------------- -->
+    <!-- Example 3: Description Lists (Terms and Definitions) -->
+    <!-- ----------------------------------------------------------------- -->
+    <div class="example-section">
+        <h2>Description Lists (<dl>)</h2>
+        <p>Used for a list of terms, with a description of each term.</p>
+        
+        <!-- The <dl> tag creates the description list -->
+        <dl>
+            <!-- The <dt> tag defines the term (name) -->
+            <dt>HTML</dt>
+            <!-- The <dd> tag describes the term (value) -->
+            <dd>HyperText Markup Language - used to structure web pages.</dd>
+            
+            <dt>CSS</dt>
+            <dd>Cascading Style Sheets - used to style web pages.</dd>
+        </dl>
+    </div>
+
+    <!-- 🎉 Congratulations! You've learned the basic list types in HTML! -->
+
+</body>
+</html>

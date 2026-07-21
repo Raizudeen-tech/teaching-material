@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Audio and Video Example</title>
+</head>
+<body>
+    <!-- 
+    ======================================================================
+    EXAMPLE: Audio and Video
+    This file demonstrates how to embed native audio and video players.
+    ======================================================================
+    -->
+
+    <h1>Native HTML5 Media Players</h1>
+
+    <h2>Audio Player</h2>
+    <p>The <code>controls</code> attribute is required to show the play/pause buttons.</p>
+    
+    <!-- 
+      Using a public domain audio file for demonstration.
+      In a real project, this might be: src="audio/my-song.mp3" 
+    -->
+    <audio src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Example.ogg" controls>
+        <!-- Fallback text for very old browsers -->
+        Your browser does not support the audio element.
+    </audio>
+
+    <hr>
+
+    <h2>Video Player</h2>
+    <p>We can set the width and use a <code>poster</code> image that shows before playing.</p>
+    
+    <!-- 
+      Using a public domain video file for demonstration. 
+    -->
+    <video 
+        src="https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c0/Big_Buck_Bunny_4K.webm/Big_Buck_Bunny_4K.webm.480p.vp9.webm" 
+        controls 
+        width="500" 
+        poster="https://picsum.photos/500/280">
+        
+        Your browser does not support the video tag.
+    </video>
+
+    <!-- 🎉 Congratulations! You are now a multimedia master! -->
+</body>
+</html>

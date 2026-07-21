@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Conditionals & Loops</title>
+</head>
+<body>
+    <!-- ==========================================
+         Example 4: Conditionals & Loops
+         Making decisions and repeating code.
+         ========================================== -->
+    <h1>Conditionals & Loops (Check Console)</h1>
+
+    <script>
+        // --- 1. If / Else If / Else ---
+        let hour = 14; // 2 PM
+
+        console.log("--- Conditionals ---");
+        if (hour < 12) {
+            console.log("Good morning!");
+        } else if (hour < 18) {
+            console.log("Good afternoon!");
+        } else {
+            console.log("Good evening!");
+        }
+
+        // --- 2. Switch Statement ---
+        // Good for checking one variable against many exact values
+        let day = "Monday";
+        
+        switch (day) {
+            case "Monday":
+                console.log("Start of the work week.");
+                break; // Important! Stops it from falling through to the next case
+            case "Friday":
+                console.log("TGIF!");
+                break;
+            case "Saturday":
+            case "Sunday":
+                console.log("It's the weekend!");
+                break;
+            default:
+                console.log("It's a regular day.");
+        }
+
+        // --- 3. For Loop ---
+        // Best when you know exactly how many times to repeat
+        console.log("\\n--- For Loop ---");
+        // initialization; condition; increment
+        for (let i = 1; i <= 5; i++) {
+            console.log(`Iteration number ${i}`);
+        }
+
+        // --- 4. While Loop ---
+        // Best when you want to repeat UNTIL a condition changes
+        console.log("\\n--- While Loop ---");
+        let countdown = 3;
+        while (countdown > 0) {
+            console.log(countdown + "...");
+            countdown--; // Decrease by 1
+        }
+        console.log("Liftoff!");
+    </script>
+</body>
+</html>

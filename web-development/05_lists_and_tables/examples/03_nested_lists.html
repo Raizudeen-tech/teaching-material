@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nested Lists Example</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; margin: 20px; max-width: 800px;}
+    </style>
+</head>
+<body>
+
+    <!-- =====================================================================
+         Nested Lists Example
+         This file demonstrates how to place lists inside of other lists.
+         Crucial rule: A nested list goes INSIDE an <li> element!
+         ===================================================================== -->
+
+    <h1>Web Development Course Outline</h1>
+
+    <!-- ----------------------------------------------------------------- -->
+    <!-- Example: A complex nested list structure -->
+    <!-- ----------------------------------------------------------------- -->
+    
+    <!-- Main outer list (Ordered) -->
+    <ol>
+        <li>
+            <strong>Phase 1: Internet Basics</strong>
+            <!-- Nested unordered list inside the first <li> -->
+            <ul>
+                <li>How the web works</li>
+                <li>Clients vs Servers</li>
+                <li>IP Addresses & DNS</li>
+            </ul>
+        </li> <!-- Notice how the <li> closes AFTER the nested list -->
+
+        <li>
+            <strong>Phase 2: HTML Fundamentals</strong>
+            <ul>
+                <li>Tags and Elements</li>
+                <li>Attributes</li>
+                <li>Document Structure
+                    <!-- A list nested inside a nested list! -->
+                    <ul>
+                        <li><code>&lt;!DOCTYPE html&gt;</code></li>
+                        <li><code>&lt;html&gt;</code></li>
+                        <li><code>&lt;head&gt;</code></li>
+                        <li><code>&lt;body&gt;</code></li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+        
+        <li>
+            <strong>Phase 3: CSS Styling</strong>
+            <!-- You can also nest ordered lists! -->
+            <ol type="a">
+                <li>Selectors</li>
+                <li>Colors and Backgrounds</li>
+                <li>The Box Model</li>
+            </ol>
+        </li>
+    </ol>
+
+    <!-- 🎉 Congratulations! You've mastered list inception (lists within lists)! -->
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+/* ==========================================
+   Solution 3: Typography
+   Note: Requires Google Fonts link in the HTML <head>:
+   <link href="https://fonts.googleapis.com/css2?family=Lora&family=Open+Sans:ital@0;1&display=swap" rel="stylesheet">
+   ========================================== */
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.8;
+    color: #333;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    font-family: 'Lora', serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #2c3e50;
+}
+
+.subtitle {
+    font-style: italic;
+    color: gray;
+}

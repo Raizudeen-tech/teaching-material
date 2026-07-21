@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Positioning Example</title>
+    <link rel="stylesheet" href="03_positioning.css">
+</head>
+<body>
+    <!-- 
+    ========================================================================
+    Example 3: CSS Positioning
+    Demonstrating static, relative, absolute, fixed, and sticky.
+    ========================================================================
+    -->
+
+    <!-- Fixed Header -->
+    <header class="fixed-header">
+        <h1>Fixed Header (Stays on Top)</h1>
+    </header>
+
+    <div class="content">
+        <h2>CSS Positioning Playground</h2>
+        <p>Scroll down to see sticky and fixed elements in action!</p>
+
+        <!-- Static (Default) -->
+        <div class="box static-box">
+            <strong>Static</strong>
+            <p>Normal flow. Top/Left properties don't work here.</p>
+        </div>
+
+        <!-- Relative -->
+        <div class="box relative-box">
+            <strong>Relative</strong>
+            <p>Moved 20px right and down from its normal spot.</p>
+        </div>
+
+        <!-- Absolute Positioning Context -->
+        <div class="container relative-container">
+            <p>This container has `position: relative;` so it acts as a boundary for the absolute element inside.</p>
+            
+            <!-- Absolute -->
+            <div class="absolute-box">
+                <strong>Absolute</strong>
+                <p>Top: 10px, Right: 10px</p>
+            </div>
+        </div>
+
+        <!-- Sticky -->
+        <div class="sticky-box">
+            <strong>Sticky</strong>
+            <p>I will stick to the top when you scroll past me!</p>
+        </div>
+
+        <!-- Extra content to enable scrolling -->
+        <div class="spacer">
+            <p>Keep scrolling...</p>
+        </div>
+        <div class="spacer">
+            <p>Almost there...</p>
+        </div>
+    </div>
+
+    <!-- Fixed button at bottom right -->
+    <button class="fixed-button">Fixed Button 💬</button>
+
+    <!-- 🎉 Congratulations! You can position anything anywhere! -->
+</body>
+</html>

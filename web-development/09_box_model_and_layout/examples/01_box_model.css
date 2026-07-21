@@ -1,0 +1,45 @@
+/* 
+========================================================================
+Example 1: The Box Model and box-sizing
+========================================================================
+*/
+
+/* Base styles for the boxes */
+.box {
+    /* 1. Content width and height */
+    width: 200px;
+    height: 100px;
+    background-color: lightblue;
+
+    /* 2. Padding (space inside the border, around content) */
+    padding: 20px; 
+    
+    /* 3. Border (the box edge) */
+    border: 10px solid navy;
+    
+    /* 4. Margin (space outside the border, pushing away from other elements) */
+    margin: 30px; 
+
+    /* Styling the text inside */
+    text-align: center;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Example 1: content-box (The Default) */
+.content-box-example {
+    /* Total width = 200(width) + 40(left/right padding) + 20(left/right border) = 260px! */
+    box-sizing: content-box; 
+}
+
+/* Example 2: border-box (The Recommended Way) */
+.border-box-example {
+    /* Total width remains 200px. Content area shrinks to make room for padding/border. */
+    box-sizing: border-box;
+    background-color: lightgreen;
+}
+
+/* 
+💡 Tip: Open your browser's Developer Tools (F12 or Right Click -> Inspect). 
+Select these boxes and look at the "Computed" tab to see a visual diagram of the Box Model!
+*/

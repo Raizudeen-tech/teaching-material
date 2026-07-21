@@ -1,0 +1,33 @@
+/* ==========================================
+   Exercise 1: Responsive Page
+   Task: Use media queries to change the .column width
+   - Mobile (default): 100%
+   - Desktop (min-width: 768px): 33.33%
+   ========================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    padding: 20px;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap; /* Enables wrapping */
+}
+
+.column {
+    background-color: #eee;
+    padding: 20px;
+    border: 1px solid #ccc;
+    
+    /* YOUR CODE HERE */
+    /* Hint: Set the default mobile width here */
+    width: 33.33%; /* REMOVE THIS AND FIX IT! */
+}
+
+/* YOUR CODE HERE */
+/* Hint: Add a media query for desktop to set width to 33.33% */

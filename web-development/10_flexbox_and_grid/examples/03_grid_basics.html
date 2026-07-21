@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Basics</title>
+    <link rel="stylesheet" href="03_grid_basics.css">
+</head>
+<body>
+    <!-- 
+    ========================================================================
+    Example 3: CSS Grid Basics
+    Demonstrating templates, gaps, fractions (fr), and spanning.
+    ========================================================================
+    -->
+
+    <h2>1. Basic Grid (3 equal columns)</h2>
+    <div class="grid-container basic-grid">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+        <div class="item">6</div>
+    </div>
+
+    <h2>2. Unequal Columns & Gap</h2>
+    <p>Using fr (fraction) units: 1fr, 2fr, 1fr.</p>
+    <div class="grid-container unequal-grid">
+        <div class="item">1fr</div>
+        <div class="item">2fr (Twice as wide)</div>
+        <div class="item">1fr</div>
+    </div>
+
+    <h2>3. Spanning Rows and Columns</h2>
+    <div class="grid-container span-grid">
+        <div class="item span-col-2">Spans 2 Columns</div>
+        <div class="item span-row-2">Spans 2 Rows</div>
+        <div class="item">Normal</div>
+        <div class="item">Normal</div>
+        <div class="item">Normal</div>
+    </div>
+
+    <!-- 🎉 Congratulations! Grid makes 2D layouts easy! -->
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Solution 03: Form Validator</title>
+    <style>
+        body { font-family: sans-serif; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; }
+        .error { color: red; font-size: 0.9em; display: none; }
+        input { padding: 8px; width: 250px; }
+    </style>
+</head>
+<body>
+    <h2>Register</h2>
+    <form id="reg-form">
+        <div class="form-group">
+            <label>Email:</label>
+            <input type="text" id="email">
+            <div id="email-err" class="error">Must contain an @ symbol.</div>
+        </div>
+        <div class="form-group">
+            <label>Password:</label>
+            <input type="password" id="pass">
+            <div id="pass-err" class="error">Must be at least 8 chars.</div>
+        </div>
+        <div class="form-group">
+            <label>Confirm Password:</label>
+            <input type="password" id="confirm">
+            <div id="confirm-err" class="error">Passwords do not match.</div>
+        </div>
+        <button type="submit">Register</button>
+    </form>
+
+    <script>
+        const form = document.getElementById('reg-form');
+        const email = document.getElementById('email');
+        const pass = document.getElementById('pass');
+        const confirm = document.getElementById('confirm');
+        
+        const emailErr = document.getElementById('email-err');
+        const passErr = document.getElementById('pass-err');
+        const confirmErr = document.getElementById('confirm-err');
+        
+        form.addEventListener('submit', (e) => {
+            e.preventDefault(); // Stop page refresh
+            let isValid = true;
+            
+            // Validate email
+            if (!email.value.includes('@')) {
+                emailErr.style.display = 'block';
+                isValid = false;
+            } else {
+                emailErr.style.display = 'none';
+            }
+            
+            // Validate password length
+            if (pass.value.length < 8) {
+                passErr.style.display = 'block';
+                isValid = false;
+            } else {
+                passErr.style.display = 'none';
+            }
+            
+            // Validate match
+            if (pass.value !== confirm.value || confirm.value === '') {
+                confirmErr.style.display = 'block';
+                isValid = false;
+            } else {
+                confirmErr.style.display = 'none';
+            }
+            
+            if (isValid) {
+                alert("Registration successful!");
+                form.reset();
+            }
+        });
+    </script>
+</body>
+</html>

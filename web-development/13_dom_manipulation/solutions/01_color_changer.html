@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Solution 01: Color Changer</title>
+</head>
+<body>
+    <!-- ==========================================
+         Solution: Color Changer
+         ========================================== -->
+    <h1 id="heading">Color Changer</h1>
+    
+    <button onclick="makeRed()">Red</button>
+    <button onclick="makeGreen()">Green</button>
+    <button onclick="makeBlue()">Blue</button>
+
+    <script>
+        // Select the heading
+        const heading = document.getElementById('heading');
+
+        // Functions to change color
+        function makeRed() {
+            heading.style.color = 'red';
+        }
+
+        function makeGreen() {
+            heading.style.color = 'green';
+        }
+
+        function makeBlue() {
+            heading.style.color = 'blue';
+        }
+    </script>
+</body>
+</html>

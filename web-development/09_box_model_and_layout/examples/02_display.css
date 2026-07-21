@@ -1,0 +1,48 @@
+/* 
+========================================================================
+Example 2: The Display Property
+========================================================================
+*/
+
+/* Base styles for all boxes in this demo */
+.demo-box {
+    background-color: #f0f0f0;
+    border: 2px solid #333;
+    padding: 15px;
+    margin: 10px;
+    /* Adding width/height to see how different display values react */
+    width: 120px;
+    height: 50px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* 1. Block (e.g., <div>, <p>, <h1>) */
+.display-block {
+    display: block;
+    background-color: lightsalmon;
+    /* Notice that even though width is 120px, the next element goes to a NEW line */
+}
+
+/* 2. Inline (e.g., <span>, <a>, <strong>) */
+.display-inline {
+    display: inline;
+    background-color: lightseagreen;
+    color: white;
+    /* IMPORTANT: The 120px width and 50px height set in .demo-box are IGNORED by the browser here! */
+    /* Top/bottom margins are also mostly ignored for layout flow. */
+}
+
+/* 3. Inline-Block (Best of both worlds) */
+.display-inline-block {
+    display: inline-block;
+    background-color: mediumpurple;
+    color: white;
+    /* They sit side-by-side AND respect the 120px width and 50px height! */
+}
+
+/* 4. None (Completely hidden) */
+.display-none {
+    display: none;
+    /* The element is removed as if it wasn't in the HTML at all. */
+}

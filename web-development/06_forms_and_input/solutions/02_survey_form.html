@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solution: Survey Form</title>
+    <style>
+        body { font-family: sans-serif; max-width: 600px; margin: 40px auto; line-height: 1.6; }
+        .form-group { margin-bottom: 20px; }
+        label { display: block; font-weight: bold; margin-bottom: 5px; }
+        /* Style for radio/checkbox labels so they are inline */
+        .inline-label { display: inline; font-weight: normal; }
+    </style>
+</head>
+<body>
+
+    <!-- =====================================================================
+         Solution: Survey Form
+         This is a sample solution for Exercise 2.
+         ===================================================================== -->
+
+    <h1>Quick Survey</h1>
+
+    <form action="#">
+        
+        <div class="form-group">
+            <label for="fullname">Name:</label>
+            <input type="text" id="fullname" name="fullname">
+        </div>
+
+        <div class="form-group">
+            <label for="age">Age:</label>
+            <!-- Number input with min and max constraints -->
+            <input type="number" id="age" name="age" min="10" max="100">
+        </div>
+
+        <div class="form-group">
+            <label>Gender:</label>
+            <!-- Notice all radio buttons have name="gender" -->
+            <div>
+                <input type="radio" id="gender_m" name="gender" value="male">
+                <label for="gender_m" class="inline-label">Male</label>
+            </div>
+            <div>
+                <input type="radio" id="gender_f" name="gender" value="female">
+                <label for="gender_f" class="inline-label">Female</label>
+            </div>
+            <div>
+                <input type="radio" id="gender_o" name="gender" value="prefer_not_to_say">
+                <label for="gender_o" class="inline-label">Prefer not to say</label>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>Hobbies:</label>
+            <!-- Checkboxes can have the same name if they are part of an array, but here they are just distinct inputs -->
+            <div>
+                <input type="checkbox" id="hobby_read" name="hobbies" value="reading">
+                <label for="hobby_read" class="inline-label">Reading</label>
+            </div>
+            <div>
+                <input type="checkbox" id="hobby_game" name="hobbies" value="gaming">
+                <label for="hobby_game" class="inline-label">Gaming</label>
+            </div>
+            <div>
+                <input type="checkbox" id="hobby_sport" name="hobbies" value="sports">
+                <label for="hobby_sport" class="inline-label">Sports</label>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="fav_color">Favorite Color:</label>
+            <input type="color" id="fav_color" name="fav_color">
+        </div>
+
+        <div class="form-group">
+            <label for="feedback">Feedback:</label>
+            <textarea id="feedback" name="feedback" rows="4" cols="40"></textarea>
+        </div>
+
+        <button type="submit">Submit Survey</button>
+
+    </form>
+
+</body>
+</html>

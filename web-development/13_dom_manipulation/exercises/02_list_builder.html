@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 02: List Builder</title>
+</head>
+<body>
+    <!-- ==========================================
+         Exercise 2: List Builder (Medium)
+         Instructions:
+         1. When the "Add" button is clicked, take the value from the input field.
+         2. Create a new <li> element and set its text to the input value.
+         3. Append the <li> to the <ul>.
+         4. Clear the input field.
+         5. Make the "Clear All" button remove everything inside the <ul>.
+         ========================================== -->
+    <h1>Shopping List</h1>
+    <input type="text" id="item-input" placeholder="Enter item...">
+    <button id="add-btn">Add</button>
+    <button id="clear-btn">Clear All</button>
+
+    <ul id="shopping-list"></ul>
+
+    <script>
+        // Select elements
+        const input = document.getElementById('item-input');
+        const addBtn = document.getElementById('add-btn');
+        const clearBtn = document.getElementById('clear-btn');
+        const list = document.getElementById('shopping-list');
+
+        addBtn.onclick = function() {
+            // YOUR CODE HERE
+        };
+
+        clearBtn.onclick = function() {
+            // YOUR CODE HERE
+            // Hint: setting innerHTML to '' is a quick way to clear elements!
+        };
+        
+        // 🎉 Good luck!
+    </script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!-- 
+========================================================================
+Example 4: Nesting and Indentation
+This file shows how elements can be nested inside one another,
+forming a Parent > Child > Grandchild tree structure.
+Proper indentation is crucial for readable code.
+======================================================================== 
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Proper Nesting</title>
+</head>
+<body>
+
+    <!-- 
+      BAD NESTING (Do not do this):
+      Notice how it's hard to read because there are no indents.
+      Also, overlapping tags (<b><i>text</b></i>) is invalid HTML!
+    -->
+    <div>
+    <p>This is a paragraph with <b><i>badly nested text</b></i>.</p>
+    </div>
+
+    <!-- 
+      GOOD NESTING:
+      Clear indentation. The last opened tag is the first one closed!
+    -->
+    
+    <!-- PARENT element (div) -->
+    <div>
+        
+        <!-- CHILD element (h2) -->
+        <h2>My Favorite Recipe</h2>
+        
+        <!-- CHILD element (p) -->
+        <p>
+            This recipe requires exactly 
+            
+            <!-- GRANDCHILD element (strong) -->
+            <strong>three</strong> 
+            
+            ingredients!
+        </p>
+
+    </div>
+
+</body>
+</html>
+
+<!-- 🎉 Beautiful, clean, nested code! -->

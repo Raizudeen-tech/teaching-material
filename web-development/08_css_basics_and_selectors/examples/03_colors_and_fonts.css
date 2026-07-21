@@ -1,0 +1,79 @@
+/* ==========================================
+   Example 3: Colors & Fonts
+   ========================================== */
+
+/* 1. TYPOGRAPHY AND GOOGLE FONTS */
+body {
+    /* Using the Roboto font we linked in HTML. 
+       'sans-serif' is the fallback if Roboto fails to load. */
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px; /* Base font size */
+    line-height: 1.6; /* Spacing between lines (1.6x the font size) */
+    color: #333; /* Dark gray text */
+    padding: 20px;
+}
+
+h1, h2 {
+    /* Using the Playfair Display font */
+    font-family: 'Playfair Display', serif;
+    color: #2c3e50;
+}
+
+.intro {
+    font-weight: 300; /* Light weight */
+    font-style: italic;
+    font-size: 1.2rem; /* 1.2x the root font size */
+}
+
+/* 2. TEXT PROPERTIES */
+.text-props {
+    text-align: center; /* Center text horizontally */
+    text-transform: uppercase; /* MAKE ALL CAPS */
+    letter-spacing: 2px; /* Space between letters */
+    text-decoration: underline; /* Underline the text */
+    text-decoration-color: red;
+}
+
+/* 3. COLOR FORMATS */
+.color-demo {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.color-box {
+    width: 150px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px black; /* Helps text stand out */
+}
+
+/* Named Colors: Simple but limited (e.g., 'red', 'blue', 'tomato') */
+.named {
+    background-color: tomato; 
+}
+
+/* Hexadecimal (#RRGGBB): Very common, base-16 math */
+.hex {
+    background-color: #2ecc71; /* Green */
+}
+
+/* RGB (Red, Green, Blue): Values 0-255 */
+.rgb {
+    background-color: rgb(52, 152, 219); /* Blue */
+}
+
+/* RGBA (Red, Green, Blue, Alpha): Alpha is opacity 0.0 to 1.0 */
+.rgba {
+    background-color: rgba(155, 89, 182, 0.5); /* Purple, 50% see-through! */
+}
+
+/* HSL (Hue, Saturation, Lightness): Very intuitive for designers!
+   Hue: 0-360 (degrees on color wheel), Sat: 0-100%, Light: 0-100% */
+.hsl {
+    background-color: hsl(39, 100%, 50%); /* Orange */
+}

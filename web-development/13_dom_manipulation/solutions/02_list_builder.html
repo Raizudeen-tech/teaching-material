@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Solution 02: List Builder</title>
+</head>
+<body>
+    <!-- ==========================================
+         Solution: List Builder
+         ========================================== -->
+    <h1>Shopping List</h1>
+    <input type="text" id="item-input" placeholder="Enter item...">
+    <button id="add-btn">Add</button>
+    <button id="clear-btn">Clear All</button>
+
+    <ul id="shopping-list"></ul>
+
+    <script>
+        const input = document.getElementById('item-input');
+        const addBtn = document.getElementById('add-btn');
+        const clearBtn = document.getElementById('clear-btn');
+        const list = document.getElementById('shopping-list');
+
+        addBtn.onclick = function() {
+            const itemText = input.value;
+            
+            // Check if input is not empty
+            if(itemText.trim() !== "") {
+                const li = document.createElement('li');
+                li.textContent = itemText;
+                list.appendChild(li);
+                
+                // Clear input
+                input.value = '';
+            }
+        };
+
+        clearBtn.onclick = function() {
+            // Efficient way to clear all children
+            list.innerHTML = '';
+        };
+    </script>
+</body>
+</html>

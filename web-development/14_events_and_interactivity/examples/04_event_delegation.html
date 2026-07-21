@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>04 Event Delegation</title>
+    <style>
+        li { padding: 5px; cursor: pointer; }
+        li:hover { background-color: #eee; }
+    </style>
+</head>
+<body>
+    <!-- ==========================================
+         Example 4: Event Delegation
+         Adding ONE listener to the parent instead of many to children
+         ========================================== -->
+    <h1>Event Delegation</h1>
+    <button id="add-item">Add New Item</button>
+    
+    <ul id="item-list">
+        <li>Existing Item 1</li>
+        <li>Existing Item 2</li>
+    </ul>
+
+    <script>
+        const list = document.getElementById('item-list');
+        const addBtn = document.getElementById('add-item');
+        let counter = 3;
+
+        // Add new items dynamically
+        addBtn.addEventListener('click', function() {
+            const li = document.createElement('li');
+            li.textContent = `New Item ${counter++}`;
+            list.appendChild(li);
+        });
+
+        // ----------------------------------------
+        // The Magic of Event Delegation
+        // ----------------------------------------
+        // We attach the listener to the <ul>, NOT the individual <li>s.
+        // This works for existing items AND items added in the future!
+        
+        list.addEventListener('click', function(event) {
+            // Check if what was clicked was actually an LI
+            if (event.target.tagName === 'LI') {
+                event.target.style.textDecoration = 'line-through';
+                event.target.style.color = 'gray';
+            }
+        });
+        
+    </script>
+</body>
+</html>

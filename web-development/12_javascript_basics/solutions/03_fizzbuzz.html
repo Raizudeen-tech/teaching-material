@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Solution 3: FizzBuzz</title>
+</head>
+<body>
+    <!-- ==========================================
+         Solution 3: FizzBuzz
+         ========================================== -->
+    <h1>Solution 3: FizzBuzz (Check Console)</h1>
+
+    <script>
+        // Loop from 1 to 100
+        for (let i = 1; i <= 100; i++) {
+            
+            // Check for both 3 AND 5 FIRST!
+            // If you check just 3 first, 15 will print "Fizz" and skip this block.
+            if (i % 3 === 0 && i % 5 === 0) {
+                console.log("FizzBuzz");
+            } 
+            // Then check for 3
+            else if (i % 3 === 0) {
+                console.log("Fizz");
+            } 
+            // Then check for 5
+            else if (i % 5 === 0) {
+                console.log("Buzz");
+            } 
+            // Otherwise, print the number itself
+            else {
+                console.log(i);
+            }
+        }
+    </script>
+</body>
+</html>

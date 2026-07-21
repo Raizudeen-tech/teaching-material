@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Types Example</title>
+    <style>
+        body { font-family: sans-serif; margin: 40px; max-width: 600px; }
+        .form-group { margin-bottom: 20px; padding: 10px; border-bottom: 1px solid #eee; }
+        label { display: inline-block; width: 150px; font-weight: bold; }
+        input { padding: 5px; }
+    </style>
+</head>
+<body>
+
+    <!-- =====================================================================
+         Input Types Example
+         This file showcases the wide variety of HTML5 input types available.
+         Notice how your browser (and especially mobile keyboards) handle 
+         these differently!
+         ===================================================================== -->
+
+    <h1>HTML5 Input Types</h1>
+    <p>Try filling these out. Notice how the browser provides special pickers for dates, colors, etc.!</p>
+
+    <form action="#">
+        
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="user_email" placeholder="name@example.com">
+        </div>
+
+        <div class="form-group">
+            <label for="number">Number:</label>
+            <!-- min and max limit the allowed values. step controls increments. -->
+            <input type="number" id="number" name="user_age" min="1" max="100" step="1" value="18">
+        </div>
+
+        <div class="form-group">
+            <label for="date">Date:</label>
+            <input type="date" id="date" name="user_birthday">
+        </div>
+
+        <div class="form-group">
+            <label for="time">Time:</label>
+            <input type="time" id="time" name="appointment_time">
+        </div>
+
+        <div class="form-group">
+            <label for="color">Color:</label>
+            <input type="color" id="color" name="favorite_color" value="#ff0000">
+        </div>
+
+        <div class="form-group">
+            <label for="range">Range (Slider):</label>
+            <input type="range" id="range" name="volume" min="0" max="100">
+        </div>
+
+        <div class="form-group">
+            <label for="file">File Upload:</label>
+            <input type="file" id="file" name="resume">
+        </div>
+
+        <div class="form-group">
+            <label for="url">Website URL:</label>
+            <input type="url" id="url" name="website" placeholder="https://...">
+        </div>
+
+        <div class="form-group">
+            <label for="tel">Telephone:</label>
+            <input type="tel" id="tel" name="phone" placeholder="123-456-7890">
+        </div>
+
+        <div class="form-group">
+            <label for="search">Search Box:</label>
+            <input type="search" id="search" name="query" placeholder="Search...">
+        </div>
+
+        <!-- Hidden inputs store data that the user doesn't need to see, 
+             but needs to be sent to the server (like an ID) -->
+        <input type="hidden" name="user_id" value="998877">
+
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+/* ==========================================
+   Example 1: Media Queries CSS
+   Demonstrating mobile-first approach.
+   ========================================== */
+
+/* 1. Base Styles (Mobile First) - applies to ALL screens */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #ffeaa7; /* Yellowish for mobile */
+    color: #333;
+    transition: background-color 0.5s ease; /* Smooth transition */
+}
+
+.container {
+    max-width: 100%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h1 {
+    font-size: 1.5rem; /* Smaller font for mobile */
+}
+
+/* Hide tablet and desktop text by default */
+.tablet-text, .desktop-text {
+    display: none;
+}
+.mobile-text {
+    display: block;
+    font-weight: bold;
+    color: #d63031;
+}
+
+/* ------------------------------------------ */
+/* 2. Tablet Breakpoint (min-width: 768px)    */
+/* ------------------------------------------ */
+@media (min-width: 768px) {
+    body {
+        background-color: #81ecec; /* Cyan for tablet */
+        padding: 40px;
+    }
+    
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    /* Update indicator */
+    .mobile-text { display: none; }
+    .tablet-text { 
+        display: block; 
+        font-weight: bold;
+        color: #00cec9;
+    }
+}
+
+/* ------------------------------------------ */
+/* 3. Desktop Breakpoint (min-width: 1024px)  */
+/* ------------------------------------------ */
+@media (min-width: 1024px) {
+    body {
+        background-color: #a29bfe; /* Purple for desktop */
+        padding: 60px;
+    }
+    
+    h1 {
+        font-size: 3.5rem;
+    }
+
+    .container {
+        max-width: 800px; /* Constrain width on large screens */
+    }
+
+    /* Update indicator */
+    .tablet-text { display: none; }
+    .desktop-text { 
+        display: block; 
+        font-weight: bold;
+        color: #6c5ce7;
+    }
+}

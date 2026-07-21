@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Operators</title>
+</head>
+<body>
+    <!-- ==========================================
+         Example 3: Operators
+         Arithmetic, Comparison, and Logical
+         ========================================== -->
+    <h1>Operators Demo (Check Console)</h1>
+
+    <script>
+        // --- 1. Arithmetic Operators ---
+        let a = 10;
+        let b = 3;
+
+        console.log("Arithmetic:");
+        console.log("a + b =", a + b); // 13
+        console.log("a - b =", a - b); // 7
+        console.log("a * b =", a * b); // 30
+        console.log("a / b =", a / b); // 3.333...
+        console.log("a % b =", a % b); // 1 (Remainder of 10 divided by 3)
+        console.log("a ** b =", a ** b); // 1000 (10 to the power of 3)
+
+        // --- 2. Comparison Operators ---
+        // These always return a Boolean (true/false)
+        let x = 5;
+        let y = 10;
+        let z = "5"; // Note: this is a string!
+
+        console.log("\\nComparison:");
+        console.log("x > y:", x > y); // false
+        console.log("x <= y:", x <= y); // true
+        
+        // Strict Equality (===) vs Loose Equality (==)
+        // == converts types before comparing (bad practice)
+        // === checks both value AND type (good practice)
+        console.log("x == z:", x == z);   // true (Number 5 == String "5")
+        console.log("x === z:", x === z); // false (Number !== String)
+        
+        console.log("x !== y:", x !== y); // true (x is strict-not-equal to y)
+
+        // --- 3. Logical Operators ---
+        // && (AND) - true only if ALL conditions are true
+        // || (OR) - true if AT LEAST ONE condition is true
+        // ! (NOT) - flips true to false, false to true
+
+        let hasTicket = true;
+        let isVip = false;
+
+        console.log("\\nLogical:");
+        console.log("hasTicket && isVip:", hasTicket && isVip); // false
+        console.log("hasTicket || isVip:", hasTicket || isVip); // true
+        console.log("!hasTicket:", !hasTicket); // false
+    </script>
+</body>
+</html>

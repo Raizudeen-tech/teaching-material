@@ -1,0 +1,18 @@
+/* ==========================================
+   Solution 1: Style a Page
+   ========================================== */
+
+body {
+    background-color: #f0f8ff; /* AliceBlue */
+    font-family: sans-serif;
+}
+
+header h1 {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+}
+
+li {
+    color: darkgreen;
+}

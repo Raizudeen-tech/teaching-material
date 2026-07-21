@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Three Ways to Add CSS</title>
+    
+    <!-- 2. INTERNAL CSS: Goes in the <head> inside <style> tags.
+         Good for single pages, but harder to reuse across a whole site. -->
+    <style>
+        .internal-style {
+            background-color: lightblue;
+            padding: 10px;
+            border: 2px solid blue;
+        }
+    </style>
+
+    <!-- 3. EXTERNAL CSS: Links to a separate .css file.
+         This is the BEST practice! It keeps HTML clean and lets you share styles across many pages. -->
+    <link rel="stylesheet" href="01_external.css">
+</head>
+<body>
+    <!-- ==========================================
+         Example 1: Three Ways to Add CSS
+         Demonstrating inline, internal, and external CSS.
+         ========================================== -->
+
+    <h1>Adding CSS to HTML</h1>
+
+    <!-- 1. INLINE CSS: Goes directly on the tag using the 'style' attribute.
+         Try to avoid this! It's messy and hard to maintain. -->
+    <p style="color: red; font-size: 20px;">
+        1. This paragraph uses INLINE CSS (red text, large font).
+    </p>
+
+    <div class="internal-style">
+        <p>2. This div uses INTERNAL CSS (light blue background). The styles are in the &lt;head&gt;.</p>
+    </div>
+
+    <div class="external-style">
+        <p>3. This div uses EXTERNAL CSS (green background). The styles are in 01_external.css!</p>
+    </div>
+
+    <!-- 🎉 Notice how the external CSS makes the HTML much cleaner! -->
+</body>
+</html>

@@ -1,0 +1,89 @@
+/* 
+========================================================================
+Exercise 2: Positioning (Medium)
+
+Instructions:
+1. .top-nav: 
+   - Position it so it stays at the top of the viewport even when scrolling.
+   - Make sure it spans the full width.
+   - Give it a high z-index so it stays above everything.
+2. .sidebar:
+   - Position it so it scrolls normally until it reaches 70px from the top, 
+     then "sticks" there.
+3. .article-card:
+   - This container needs a positioning context so the badge can be placed relative to it.
+4. .badge:
+   - Position it absolutely within the .article-card.
+   - Place it 10px from the top and 10px from the right of the card.
+========================================================================
+*/
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+    /* Adding top padding so content isn't hidden under the nav */
+    padding-top: 60px; 
+}
+
+/* Task 1: Fixed Navigation */
+.top-nav {
+    background-color: darkblue;
+    color: white;
+    padding: 15px;
+    margin: 0;
+    /* YOUR CODE HERE */
+}
+
+/* Layout setup (You don't need to change this) */
+.layout {
+    display: flex; /* We'll learn this in Phase 10! */
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Task 2: Sticky Sidebar */
+.sidebar {
+    width: 250px;
+    background-color: #f4f4f4;
+    padding: 20px;
+    height: max-content;
+    /* YOUR CODE HERE */
+}
+
+.main-content {
+    flex: 1;
+    padding-left: 30px;
+}
+
+/* Task 3: The Card Container (Positioning Context) */
+.article-card {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    /* YOUR CODE HERE */
+}
+
+/* Task 4: The Absolute Badge */
+.badge {
+    background-color: red;
+    color: white;
+    padding: 5px 10px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    border-radius: 3px;
+    /* YOUR CODE HERE */
+}
+
+.spacer {
+    height: 400px;
+    background-color: #eee;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 🎉 Congratulations when your nav is fixed, sidebar is sticky, and badge is cornered! */

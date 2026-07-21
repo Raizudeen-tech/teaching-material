@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Solution 02: Keyboard Game</title>
+    <style>
+        body { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; font-family: sans-serif; }
+        .key-display { font-size: 80px; font-weight: bold; color: blue; }
+        .meta-info { font-size: 24px; color: gray; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <h1>Press any key!</h1>
+    
+    <div class="key-display" id="key-name">...</div>
+    
+    <div class="meta-info">
+        KeyCode: <span id="key-code">--</span> <br><br>
+        Shift Key: <span id="shift-status">false</span> | 
+        Ctrl Key: <span id="ctrl-status">false</span> | 
+        Alt Key: <span id="alt-status">false</span>
+    </div>
+
+    <script>
+        const keyName = document.getElementById('key-name');
+        const keyCode = document.getElementById('key-code');
+        const shiftStatus = document.getElementById('shift-status');
+        const ctrlStatus = document.getElementById('ctrl-status');
+        const altStatus = document.getElementById('alt-status');
+        
+        window.addEventListener('keydown', (e) => {
+            // Update main keys
+            // If it's a space, show text "Space" so it's not invisible
+            keyName.textContent = e.key === ' ' ? 'Space' : e.key;
+            keyCode.textContent = e.keyCode;
+            
+            // Update modifier booleans
+            shiftStatus.textContent = e.shiftKey;
+            ctrlStatus.textContent = e.ctrlKey;
+            altStatus.textContent = e.altKey;
+        });
+    </script>
+</body>
+</html>

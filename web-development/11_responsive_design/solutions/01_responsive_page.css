@@ -1,0 +1,33 @@
+/* ==========================================
+   Solution 1: Responsive Page
+   ========================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    padding: 20px;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.column {
+    background-color: #eee;
+    padding: 20px;
+    border: 1px solid #ccc;
+    
+    /* Mobile-first: Full width */
+    width: 100%; 
+}
+
+/* Desktop breakpoint */
+@media (min-width: 768px) {
+    .column {
+        width: 33.33%; /* 3 columns on larger screens */
+    }
+}

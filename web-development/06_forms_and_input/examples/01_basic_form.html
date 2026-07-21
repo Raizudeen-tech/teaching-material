@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Form Example</title>
+    <style>
+        body { font-family: sans-serif; margin: 40px; }
+        .form-group { margin-bottom: 15px; }
+        /* Make labels display as blocks so inputs go on the next line */
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        input { padding: 8px; width: 200px; }
+        button { padding: 10px 15px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <!-- =====================================================================
+         Basic Form Example
+         This file demonstrates a simple login form with labels and inputs.
+         ===================================================================== -->
+
+    <h1>Login Form</h1>
+
+    <!-- The <form> tag encloses all the input fields.
+         action="/submit" would send data to a server at that URL.
+         method="POST" hides the data from the URL (crucial for passwords). -->
+    <form action="#" method="POST">
+        
+        <!-- Grouping elements for styling -->
+        <div class="form-group">
+            <!-- The 'for' attribute links this label to the input with id="username" -->
+            <label for="username">Username:</label>
+            <!-- type="text" is a standard single-line text box.
+                 name="username" is what the server will call this data.
+                 required makes sure the user fills this out. -->
+            <input type="text" id="username" name="username" placeholder="Enter your username" required>
+        </div>
+
+        <div class="form-group">
+            <!-- The 'for' attribute links this label to the input with id="password" -->
+            <label for="password">Password:</label>
+            <!-- type="password" hides the characters as dots or asterisks. -->
+            <input type="password" id="password" name="password" placeholder="Enter your password" required>
+        </div>
+
+        <!-- The submit button sends the form data -->
+        <button type="submit">Log In</button>
+
+    </form>
+
+    <!-- 🎉 Congratulations! You've seen a basic HTML form! -->
+
+</body>
+</html>

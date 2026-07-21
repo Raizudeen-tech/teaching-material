@@ -1,0 +1,82 @@
+/* ==========================================
+   Example 2: Responsive Navbar CSS
+   ========================================== */
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.navbar {
+    background-color: #2d3436;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex; /* Horizontal by default */
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+}
+
+.nav-links li a:hover {
+    background-color: #636e72;
+}
+
+/* Hide checkbox and hamburger icon on desktop */
+.menu-toggle {
+    display: none;
+}
+.hamburger {
+    display: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+/* ------------------------------------------ */
+/* Mobile Styles (max-width: 768px)           */
+/* Using desktop-first approach for variety   */
+/* ------------------------------------------ */
+@media (max-width: 768px) {
+    .hamburger {
+        display: block; /* Show hamburger icon */
+    }
+
+    .nav-links {
+        display: none; /* Hide links by default on mobile */
+        flex-direction: column;
+        width: 100%;
+        background-color: #2d3436;
+        position: absolute;
+        top: 50px;
+        left: 0;
+    }
+
+    .nav-links li {
+        text-align: center;
+        border-top: 1px solid #636e72;
+    }
+
+    /* Checkbox Hack: When checkbox is checked, show the nav-links */
+    .menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+}
+
+main { padding: 20px; }

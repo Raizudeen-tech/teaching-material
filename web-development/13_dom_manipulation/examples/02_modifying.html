@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>02 Modifying Elements</title>
+    <style>
+        .active { background-color: lightgreen; font-weight: bold; }
+        .box { padding: 20px; border: 1px solid black; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <!-- ==========================================
+         Example 2: Modifying Elements
+         Demonstrating changing text, HTML, styles, and classes
+         ========================================== -->
+    <h1 id="header">Original Header</h1>
+    <div id="content-box" class="box">Original Content</div>
+    
+    <button onclick="changeText()">Change TextContent</button>
+    <button onclick="changeHTML()">Change innerHTML</button>
+    <button onclick="changeStyle()">Change Style</button>
+    <button onclick="toggleClass()">Toggle Class</button>
+    
+    <script>
+        const header = document.getElementById('header');
+        const contentBox = document.getElementById('content-box');
+
+        // ----------------------------------------
+        // textContent vs innerHTML
+        // ----------------------------------------
+        function changeText() {
+            // Treats everything as plain text
+            contentBox.textContent = '<strong>Changed</strong> using textContent!';
+        }
+
+        function changeHTML() {
+            // Parses string as HTML
+            contentBox.innerHTML = '<strong>Changed</strong> using innerHTML!';
+        }
+
+        // ----------------------------------------
+        // Changing Styles directly
+        // ----------------------------------------
+        function changeStyle() {
+            // Access inline styles using camelCase properties
+            header.style.color = 'purple';
+            header.style.fontSize = '40px';
+        }
+
+        // ----------------------------------------
+        // Managing Classes
+        // ----------------------------------------
+        function toggleClass() {
+            // classList provides add(), remove(), toggle(), contains()
+            contentBox.classList.toggle('active');
+        }
+        
+        // 🎉 Congratulations! You can now modify the DOM dynamically!
+    </script>
+</body>
+</html>

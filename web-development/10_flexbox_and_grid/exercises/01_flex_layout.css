@@ -1,0 +1,40 @@
+/* 
+========================================================================
+Exercise 1: Flex Layout (Easy)
+
+Instructions:
+1. .card-container:
+   - Make it a flex container.
+   - Distribute the space so cards have equal space between them, and also space on the edges (use justify-content).
+   - Add a gap of 20px.
+2. .card:
+   - Give each card a flex basis of about 30% so they take up equal widths.
+========================================================================
+*/
+
+body {
+    font-family: sans-serif;
+    padding: 40px;
+    background-color: #f4f4f4;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* 1. The Container */
+.card-container {
+    /* YOUR CODE HERE */
+}
+
+/* 2. The Items */
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    /* YOUR CODE HERE */
+}
+
+/* 🎉 Congratulations when the cards are side-by-side with nice spacing! */

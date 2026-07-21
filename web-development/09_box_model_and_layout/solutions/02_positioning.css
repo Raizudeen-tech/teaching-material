@@ -1,0 +1,86 @@
+/* 
+========================================================================
+Sample Solution 2: Positioning
+========================================================================
+*/
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+    padding-top: 60px; 
+}
+
+/* Task 1: Fixed Navigation */
+.top-nav {
+    background-color: darkblue;
+    color: white;
+    padding: 15px;
+    margin: 0;
+    
+    /* Solutions */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000; /* High number to stay on top */
+}
+
+.layout {
+    display: flex; 
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Task 2: Sticky Sidebar */
+.sidebar {
+    width: 250px;
+    background-color: #f4f4f4;
+    padding: 20px;
+    height: max-content;
+    
+    /* Solutions */
+    position: sticky;
+    top: 70px; /* Sticks when 70px from viewport top (below fixed nav) */
+}
+
+.main-content {
+    flex: 1;
+    padding-left: 30px;
+}
+
+/* Task 3: The Card Container */
+.article-card {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    
+    /* Solution */
+    position: relative; /* Becomes the positioning context for the badge */
+}
+
+/* Task 4: The Absolute Badge */
+.badge {
+    background-color: red;
+    color: white;
+    padding: 5px 10px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    border-radius: 3px;
+    
+    /* Solutions */
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.spacer {
+    height: 400px;
+    background-color: #eee;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

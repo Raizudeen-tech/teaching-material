@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Form Example</title>
+    <style>
+        body { font-family: sans-serif; margin: 40px; max-width: 600px; line-height: 1.6; }
+        fieldset { margin-bottom: 20px; border: 1px solid #ccc; border-radius: 5px; padding: 15px; }
+        legend { font-weight: bold; background: #fff; padding: 0 5px; }
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; margin-bottom: 5px; }
+        /* Style for radio/checkbox labels so they are inline */
+        .inline-label { display: inline; font-weight: normal; }
+        input[type="text"], input[type="email"], select, textarea { width: 100%; padding: 8px; box-sizing: border-box; }
+        button { padding: 10px 20px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background-color: #0056b3; }
+    </style>
+</head>
+<body>
+
+    <!-- =====================================================================
+         Advanced Form Example
+         This file brings together radio buttons, checkboxes, dropdowns,
+         textareas, and fieldsets.
+         ===================================================================== -->
+
+    <h1>Event Registration</h1>
+
+    <form action="#">
+        
+        <!-- <fieldset> groups related inputs together. <legend> is the caption. -->
+        <fieldset>
+            <legend>Personal Information</legend>
+            
+            <div class="form-group">
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Browser Preference (Datalist):</label>
+                <input list="browsers" name="browser" id="browser">
+                <datalist id="browsers">
+                    <option value="Chrome">
+                    <option value="Firefox">
+                    <option value="Safari">
+                    <option value="Edge">
+                    <option value="Opera">
+                </datalist>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Event Details</legend>
+            
+            <div class="form-group">
+                <label for="ticket_type">Ticket Type (Dropdown):</label>
+                <!-- <select> creates a dropdown. <option> is an item in the list. -->
+                <select id="ticket_type" name="ticket_type">
+                    <option value="general">General Admission ($50)</option>
+                    <option value="vip">VIP Pass ($150)</option>
+                    <option value="student">Student Discount ($25)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Dietary Requirements (Radio - pick ONE):</label>
+                <!-- All radios must have the exact same 'name' attribute to work as a group -->
+                <div>
+                    <input type="radio" id="diet_none" name="diet" value="none" checked>
+                    <label for="diet_none" class="inline-label">None</label>
+                </div>
+                <div>
+                    <input type="radio" id="diet_veg" name="diet" value="vegetarian">
+                    <label for="diet_veg" class="inline-label">Vegetarian</label>
+                </div>
+                <div>
+                    <input type="radio" id="diet_vegan" name="diet" value="vegan">
+                    <label for="diet_vegan" class="inline-label">Vegan</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Workshops attending (Checkbox - pick MANY):</label>
+                <!-- Checkboxes allow multiple selections. -->
+                <div>
+                    <input type="checkbox" id="ws_html" name="workshops" value="html">
+                    <label for="ws_html" class="inline-label">HTML Basics</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="ws_css" name="workshops" value="css">
+                    <label for="ws_css" class="inline-label">Advanced CSS</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="ws_js" name="workshops" value="js">
+                    <label for="ws_js" class="inline-label">JavaScript 101</label>
+                </div>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Additional Comments</legend>
+            <div class="form-group">
+                <label for="comments">Anything else we should know?</label>
+                <!-- <textarea> is for multi-line text. rows and cols control the size. -->
+                <textarea id="comments" name="comments" rows="4" placeholder="Type your message here..."></textarea>
+            </div>
+        </fieldset>
+
+        <button type="submit">Complete Registration</button>
+        <!-- A reset button clears the entire form -->
+        <button type="reset" style="background-color: #6c757d; margin-left: 10px;">Reset Form</button>
+
+    </form>
+
+</body>
+</html>

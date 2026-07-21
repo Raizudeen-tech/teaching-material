@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>01 Event Listeners</title>
+    <style>
+        .box { width: 150px; height: 150px; background: lightblue; display: flex; align-items: center; justify-content: center; margin: 10px; cursor: pointer; transition: 0.2s; }
+    </style>
+</head>
+<body>
+    <!-- ==========================================
+         Example 1: Event Listeners
+         Demonstrating click, mouse enter/leave, and removeEventListener
+         ========================================== -->
+    <h1>Event Listeners</h1>
+    
+    <div id="interactive-box" class="box">Hover Me!</div>
+    <button id="click-btn">Click Me</button>
+    <button id="stop-btn">Stop Listening</button>
+
+    <script>
+        const box = document.getElementById('interactive-box');
+        const clickBtn = document.getElementById('click-btn');
+        const stopBtn = document.getElementById('stop-btn');
+
+        // ----------------------------------------
+        // Mouse Events
+        // ----------------------------------------
+        box.addEventListener('mouseenter', function() {
+            box.style.background = 'coral';
+            box.textContent = 'Mouse Inside!';
+        });
+
+        box.addEventListener('mouseleave', function() {
+            box.style.background = 'lightblue';
+            box.textContent = 'Hover Me!';
+        });
+
+        // ----------------------------------------
+        // Click Event & Named Functions
+        // ----------------------------------------
+        function sayHello() {
+            alert("Hello there!");
+        }
+
+        // Pass the function definition, don't call it (no parentheses)
+        clickBtn.addEventListener('click', sayHello);
+
+        // ----------------------------------------
+        // Removing Event Listeners
+        // ----------------------------------------
+        stopBtn.addEventListener('click', function() {
+            // You can only remove named functions, not anonymous functions
+            clickBtn.removeEventListener('click', sayHello);
+            alert("Click listener removed from first button!");
+        });
+        
+        // 🎉 Awesome job listening to events!
+    </script>
+</body>
+</html>

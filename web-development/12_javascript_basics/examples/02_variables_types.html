@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Variables and Types</title>
+</head>
+<body>
+    <!-- ==========================================
+         Example 2: Variables & Data Types
+         Open the console to see the output!
+         ========================================== -->
+    <h1>Check your console (F12)!</h1>
+
+    <script>
+        // --- 1. Variables ---
+        
+        // let: a variable that CAN change
+        let score = 10;
+        console.log("Initial score:", score);
+        score = 15; // Changing the value
+        console.log("Updated score:", score);
+
+        // const: a variable that CANNOT change (constant)
+        const playerName = "Alice";
+        console.log("Player name:", playerName);
+        // playerName = "Bob"; // ERROR! Cannot reassign a const.
+
+        // --- 2. Data Types ---
+        
+        // String (Text)
+        let message = "Hello, World!";
+        
+        // Number (Integers and decimals)
+        let age = 30;
+        let price = 19.99;
+        
+        // Boolean (true or false)
+        let isGameOver = false;
+        
+        // Undefined (variable declared but no value assigned yet)
+        let mysteryVariable;
+        
+        // Null (intentionally empty value)
+        let emptyValue = null;
+
+        // Using typeof to check types
+        console.log("Type of message:", typeof message); // string
+        console.log("Type of age:", typeof age); // number
+        console.log("Type of isGameOver:", typeof isGameOver); // boolean
+        console.log("Type of mysteryVariable:", typeof mysteryVariable); // undefined
+
+        // --- 3. Template Literals (Modern Strings) ---
+        // Using backticks (`) allows us to inject variables easily using ${}
+        let greeting = `Welcome back, ${playerName}! Your score is ${score}.`;
+        console.log(greeting);
+    </script>
+</body>
+</html>

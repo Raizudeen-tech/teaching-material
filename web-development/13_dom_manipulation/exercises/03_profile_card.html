@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 03: Profile Card</title>
+    <style>
+        .card { border: 1px solid #ccc; padding: 20px; width: 300px; border-radius: 8px; transition: 0.3s; }
+        .dark-mode { background-color: #333; color: white; border-color: #555; }
+    </style>
+</head>
+<body>
+    <!-- ==========================================
+         Exercise 3: Profile Card (Medium)
+         Instructions:
+         1. Populate the span elements with data from the 'userData' object.
+         2. Make the 'Toggle Dark Mode' button toggle the 'dark-mode' class on the card div.
+         ========================================== -->
+    <div id="profile-card" class="card">
+        <h2>Profile</h2>
+        <p><strong>Name:</strong> <span id="name-display"></span></p>
+        <p><strong>Age:</strong> <span id="age-display"></span></p>
+        <p><strong>City:</strong> <span id="city-display"></span></p>
+        <p><strong>Hobby:</strong> <span id="hobby-display"></span></p>
+        <button id="theme-toggle">Toggle Dark Mode</button>
+    </div>
+
+    <script>
+        const userData = {
+            name: "Alex Smith",
+            age: 28,
+            city: "New York",
+            hobby: "Photography"
+        };
+
+        // 1. Select the display elements
+        // YOUR CODE HERE
+
+        // 2. Populate them with userData
+        // YOUR CODE HERE
+
+        // 3. Implement Dark Mode toggle
+        // YOUR CODE HERE
+        
+        // 🎉 You're doing great!
+    </script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+/* 
+========================================================================
+Exercise 3: Holy Grail Layout (Hard)
+
+Instructions:
+1. .holy-grail:
+   - Make it a grid.
+   - Min-height: 100vh.
+   - Columns: 200px 1fr 200px (Nav | Main | Sidebar).
+   - Rows: auto 1fr auto (Header | Middle Area | Footer).
+   - Setup `grid-template-areas` mapping exactly to this structure.
+2. Assign `grid-area` to the 5 children classes below so they fit the map.
+========================================================================
+*/
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+/* 1. Grid Container Setup */
+.holy-grail {
+    /* YOUR CODE HERE */
+}
+
+/* 2. Assign Grid Areas */
+.hg-header {
+    background-color: #ff9999;
+    padding: 20px;
+    /* YOUR CODE HERE */
+}
+
+.hg-nav {
+    background-color: #99ccff;
+    padding: 20px;
+    /* YOUR CODE HERE */
+}
+
+.hg-main {
+    background-color: #eeeeee;
+    padding: 20px;
+    /* YOUR CODE HERE */
+}
+
+.hg-sidebar {
+    background-color: #99ff99;
+    padding: 20px;
+    /* YOUR CODE HERE */
+}
+
+.hg-footer {
+    background-color: #ffcc99;
+    padding: 20px;
+    /* YOUR CODE HERE */
+}
+
+/* 🎉 Congratulations on building a professional full-page layout! */

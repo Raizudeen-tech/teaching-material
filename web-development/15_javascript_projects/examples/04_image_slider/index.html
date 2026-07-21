@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Slider</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="slider-container">
+        <div class="slides">
+            <img class="slide active" src="https://picsum.photos/id/1015/600/400" alt="Landscape">
+            <img class="slide" src="https://picsum.photos/id/1016/600/400" alt="Mountains">
+            <img class="slide" src="https://picsum.photos/id/1018/600/400" alt="Nature">
+        </div>
+        <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+        <button class="next" onclick="changeSlide(1)">&#10095;</button>
+        <div class="dots">
+            <span class="dot active" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

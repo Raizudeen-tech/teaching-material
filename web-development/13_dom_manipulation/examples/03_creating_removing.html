@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>03 Creating & Removing Elements</title>
+</head>
+<body>
+    <!-- ==========================================
+         Example 3: Creating and Removing Elements
+         ========================================== -->
+    <h1>My Todo List</h1>
+    <button onclick="addItem()">Add Item</button>
+    
+    <ul id="todo-list">
+        <li>Learn HTML <button onclick="removeItem(this)">Remove</button></li>
+    </ul>
+
+    <script>
+        const list = document.getElementById('todo-list');
+
+        // ----------------------------------------
+        // Creating and Appending Elements
+        // ----------------------------------------
+        function addItem() {
+            // 1. Create a new element
+            const newItem = document.createElement('li');
+            
+            // 2. Add content to it
+            newItem.innerHTML = 'New Task <button onclick="removeItem(this)">Remove</button>';
+            
+            // 3. Append it to the parent
+            list.appendChild(newItem);
+        }
+
+        // ----------------------------------------
+        // Removing Elements
+        // ----------------------------------------
+        function removeItem(buttonElement) {
+            // 'buttonElement' is the button that was clicked.
+            // Its parent is the <li> element we want to remove.
+            const listItem = buttonElement.parentElement;
+            
+            // Remove the element from the DOM
+            listItem.remove();
+        }
+        
+        // 🎉 Congratulations! You can now build things dynamically!
+    </script>
+</body>
+</html>

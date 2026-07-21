@@ -1,0 +1,65 @@
+/* 
+========================================================================
+Example 1: Flexbox Basics
+========================================================================
+*/
+
+body {
+    font-family: sans-serif;
+    padding: 20px;
+}
+
+/* Common container style */
+.flex-container {
+    background-color: #f0f0f0;
+    border: 2px dashed #ccc;
+    margin-bottom: 30px;
+    padding: 10px;
+}
+
+/* Common box style */
+.box {
+    background-color: #3498db;
+    color: white;
+    padding: 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* 1. Default Flex */
+.default-flex {
+    display: flex; 
+    /* By default: flex-direction: row; justify-content: flex-start; align-items: stretch; */
+}
+
+/* 2. Justify Content (Main Axis Alignment) */
+.justify-space-between {
+    display: flex;
+    justify-content: space-between; /* Pushes item 1 to start, 3 to end, 2 in middle */
+}
+
+/* 3. Align Items (Cross Axis Alignment) */
+.align-center {
+    display: flex;
+    height: 150px; /* Give container height to see vertical alignment */
+    align-items: center; /* Centers items vertically when direction is row */
+}
+
+.box-small { height: 30px; }
+.box-large { height: 100px; }
+
+/* 4. Flex Direction & Gap */
+.column-flex {
+    display: flex;
+    flex-direction: column; /* Main axis is now vertical! */
+    gap: 15px; /* Adds 15px space between rows/columns, much better than margins! */
+}
+
+/* 5. Perfect Centering (The holy grail of CSS made simple) */
+.perfect-center {
+    display: flex;
+    height: 200px;
+    justify-content: center; /* Horizontally center */
+    align-items: center;     /* Vertically center */
+}

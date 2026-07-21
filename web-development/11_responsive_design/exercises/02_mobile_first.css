@@ -1,0 +1,31 @@
+/* ==========================================
+   Exercise 2: Mobile First
+   Task:
+   1. Style .hero and .features for mobile first.
+   2. Use a media query (min-width: 768px) to change 
+      .features from a vertical stack to a horizontal flex row.
+   ========================================== */
+
+body { margin: 0; font-family: sans-serif; }
+
+.hero {
+    background: coral;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.features {
+    /* YOUR CODE HERE */
+    /* Set default display and gap for mobile */
+}
+
+.feature {
+    background: #f4f4f4;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+/* YOUR CODE HERE */
+/* Add media query for min-width: 768px to make .features a flex row */

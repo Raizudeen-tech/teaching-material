@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Links Demonstration</title>
+</head>
+<body>
+    <!-- 
+    ======================================================================
+    EXAMPLE: Types of Links
+    This file demonstrates absolute, relative, special, and anchor links.
+    ======================================================================
+    -->
+
+    <h1>All About Links</h1>
+    
+    <!-- Anchor links navigation -->
+    <nav>
+        <h2>Table of Contents</h2>
+        <ul>
+            <!-- The href starts with # followed by the ID of the element to jump to -->
+            <li><a href="#external">External Links</a></li>
+            <li><a href="#relative">Relative Links</a></li>
+            <li><a href="#special">Special Links</a></li>
+        </ul>
+    </nav>
+
+    <hr>
+
+    <!-- Adding id="external" creates an anchor target -->
+    <h2 id="external">External Links (Absolute URLs)</h2>
+    <p>
+        <!-- Absolute URL includes https:// -->
+        Visit <a href="https://wikipedia.org">Wikipedia</a>.
+    </p>
+    <p>
+        <!-- target="_blank" opens the link in a new tab -->
+        Search on <a href="https://google.com" target="_blank">Google (opens in new tab)</a>.
+    </p>
+
+    <hr>
+
+    <h2 id="relative">Relative Links</h2>
+    <p>
+        <!-- Points to another file in the same project -->
+        Go to the <a href="01_headings.html">Headings Example</a>.
+    </p>
+
+    <hr>
+
+    <h2 id="special">Special Links</h2>
+    <p>
+        <!-- mailto: opens the default email client -->
+        Email us: <a href="mailto:hello@example.com">hello@example.com</a>
+    </p>
+    <p>
+        <!-- tel: initiates a phone call on mobile devices -->
+        Call us: <a href="tel:+18005550199">1-800-555-0199</a>
+    </p>
+
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <!-- Link back to top -->
+    <a href="#">Back to Top</a>
+
+    <!-- 🎉 Congratulations! You've mastered hyperlinks! -->
+</body>
+</html>

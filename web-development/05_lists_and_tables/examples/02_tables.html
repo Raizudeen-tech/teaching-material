@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Tables Example</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; margin: 20px; }
+        .example-section { margin-bottom: 40px; }
+        
+        /* Basic CSS to make tables look nice. 
+           border-collapse merges borders so they don't look double-lined */
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 600px;
+            margin-bottom: 20px;
+        }
+        
+        /* Add a border and padding to table headers and data cells */
+        th, td {
+            border: 1px solid #333;
+            padding: 10px;
+            text-align: left;
+        }
+        
+        /* Give headers a background color */
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- =====================================================================
+         HTML Tables Example
+         This file demonstrates how to create structured tables for data.
+         ===================================================================== -->
+
+    <h1>Understanding HTML Tables</h1>
+
+    <!-- ----------------------------------------------------------------- -->
+    <!-- Example 1: A Simple Table -->
+    <!-- ----------------------------------------------------------------- -->
+    <div class="example-section">
+        <h2>Simple Table</h2>
+        
+        <!-- <table> is the main container -->
+        <table>
+            <!-- <tr> stands for Table Row. It creates a horizontal row. -->
+            <tr>
+                <!-- <th> stands for Table Header. Text is usually bold and centered. -->
+                <th>Name</th>
+                <th>Age</th>
+                <th>City</th>
+            </tr>
+            <tr>
+                <!-- <td> stands for Table Data. These are the regular cells. -->
+                <td>Alice</td>
+                <td>25</td>
+                <td>New York</td>
+            </tr>
+            <tr>
+                <td>Bob</td>
+                <td>30</td>
+                <td>London</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- ----------------------------------------------------------------- -->
+    <!-- Example 2: Complex Table (Thead, Tbody, Tfoot, Colspan, Rowspan) -->
+    <!-- ----------------------------------------------------------------- -->
+    <div class="example-section">
+        <h2>Advanced Table Structure & Spanning</h2>
+        
+        <table>
+            <!-- <caption> adds a title/summary to the table (great for accessibility) -->
+            <caption>Quarterly Sales Report</caption>
+            
+            <!-- <thead> groups the header content -->
+            <thead>
+                <tr>
+                    <th>Region</th>
+                    <th>Q1 Sales</th>
+                    <th>Q2 Sales</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            
+            <!-- <tbody> groups the main body content -->
+            <tbody>
+                <tr>
+                    <!-- rowspan="2" makes this cell span vertically across 2 rows -->
+                    <td rowspan="2">North America</td>
+                    <td>$10,000</td>
+                    <td>$12,000</td>
+                    <td>$22,000</td>
+                </tr>
+                <tr>
+                    <!-- Notice we only have 3 <td>s here because the first column is spanned by the row above -->
+                    <td>$8,000</td>
+                    <td>$9,500</td>
+                    <td>$17,500</td>
+                </tr>
+                <tr>
+                    <td>Europe</td>
+                    <td>$15,000</td>
+                    <td>$18,000</td>
+                    <td>$33,000</td>
+                </tr>
+            </tbody>
+            
+            <!-- <tfoot> groups the footer content (totals, summaries) -->
+            <tfoot>
+                <tr>
+                    <!-- colspan="3" makes this cell span horizontally across 3 columns -->
+                    <td colspan="3" style="text-align: right; font-weight: bold;">Grand Total:</td>
+                    <td style="font-weight: bold;">$72,500</td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+
+    <!-- 🎉 Congratulations! You've learned how to structure tabular data! -->
+
+</body>
+</html>

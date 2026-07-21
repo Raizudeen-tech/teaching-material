@@ -1,0 +1,58 @@
+/* 
+========================================================================
+Exercise 2: Grid Gallery (Medium)
+
+Instructions:
+1. .gallery:
+   - Make it a grid container.
+   - Set up 4 columns of equal fractional size (use repeat).
+   - Set up automatic rows that are 150px tall (grid-auto-rows).
+   - Add a 15px gap.
+2. .photo-wide: Make it span 2 columns.
+3. .photo-tall: Make it span 2 rows.
+4. .photo-large: Make it span 2 columns AND 2 rows.
+========================================================================
+*/
+
+body {
+    font-family: sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+/* 1. Grid Container */
+.gallery {
+    /* YOUR CODE HERE */
+}
+
+/* Base style for all photos */
+.photo {
+    background-color: #3498db;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+/* 2. Spanning Classes */
+.photo-wide {
+    background-color: #e74c3c;
+    /* YOUR CODE HERE */
+}
+
+.photo-tall {
+    background-color: #f1c40f;
+    /* YOUR CODE HERE */
+}
+
+.photo-large {
+    background-color: #2ecc71;
+    /* YOUR CODE HERE */
+}
+
+/* 🎉 Congratulations when the grid looks like an interesting mosaic! */

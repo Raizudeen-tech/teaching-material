@@ -1,0 +1,30 @@
+/* ==========================================
+   Solution 2: Selectors Practice
+   ========================================== */
+
+#main-title {
+    text-align: center;
+}
+
+.category {
+    border: 2px solid gray;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+li.sale {
+    color: red;
+    font-weight: bold;
+}
+
+#buy-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: green;
+    color: white;
+    text-decoration: none;
+}
+
+#buy-button:hover {
+    background-color: darkgreen;
+}

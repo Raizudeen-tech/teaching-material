@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hello JavaScript</title>
+    <!-- 
+      3. External JavaScript (Best Practice)
+      Using 'defer' ensures HTML loads before the JS runs.
+    -->
+    <script src="01_external.js" defer></script>
+</head>
+<body>
+    <!-- ==========================================
+         Example 1: Hello JavaScript
+         Demonstrating the 3 ways to add JS.
+         ========================================== -->
+    
+    <h1>JavaScript is Running!</h1>
+    <p>Check the console and your alert boxes.</p>
+
+    <!-- 1. Inline JavaScript (Not recommended, hard to maintain) -->
+    <button onclick="alert('Inline JS says hello!')">Click Me</button>
+
+    <!-- 2. Internal JavaScript -->
+    <script>
+        // This is a JavaScript comment!
+        /* This is a 
+           multi-line comment */
+        
+        // Let's log something to the console (F12 -> Console)
+        console.log("Hello from Internal JS!");
+    </script>
+</body>
+</html>

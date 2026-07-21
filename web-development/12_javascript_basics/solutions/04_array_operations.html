@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Solution 4: Array Operations</title>
+</head>
+<body>
+    <!-- ==========================================
+         Solution 4: Array Operations
+         ========================================== -->
+    <h1>Solution 4: Array Operations (Check Console)</h1>
+
+    <script>
+        const grades = [85, 92, 78, 90, 88, 95];
+        console.log("Grades:", grades);
+
+        // 1. calculateSum function
+        function calculateSum(numArray) {
+            let sum = 0;
+            // Iterate through the array and add each number to sum
+            for (let num of numArray) {
+                sum += num;
+            }
+            return sum;
+        }
+
+        // 2. calculateAverage function
+        function calculateAverage(numArray) {
+            // Re-use the calculateSum function we just wrote!
+            let total = calculateSum(numArray);
+            
+            // Average = total sum divided by number of items
+            return total / numArray.length;
+        }
+
+        // 3. Call and log
+        let averageGrade = calculateAverage(grades);
+        
+        // Using toFixed(2) to round to 2 decimal places (bonus!)
+        console.log(`The average grade is: ${averageGrade.toFixed(2)}`);
+
+        // EXTRA BONUS: Using modern Array methods (reduce) for sum
+        // const quickSum = grades.reduce((acc, curr) => acc + curr, 0);
+    </script>
+</body>
+</html>

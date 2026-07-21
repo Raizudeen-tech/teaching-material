@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>02 The Event Object</title>
+    <style>
+        body { height: 100vh; margin: 0; padding: 20px; }
+        #tracker { position: fixed; top: 10px; right: 10px; padding: 10px; background: #333; color: white; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <!-- ==========================================
+         Example 2: The Event Object
+         Looking at event properties and mouse tracking
+         ========================================== -->
+    <h1>The Event Object</h1>
+    <p>Press any key, click anywhere, or move your mouse!</p>
+    
+    <div id="tracker">Mouse: X: 0, Y: 0</div>
+    
+    <input type="text" id="type-here" placeholder="Type here...">
+
+    <script>
+        // ----------------------------------------
+        // Keyboard Events & Event Object
+        // ----------------------------------------
+        const input = document.getElementById('type-here');
+        
+        input.addEventListener('keydown', function(event) {
+            console.log("Event Type:", event.type);
+            console.log("Key pressed:", event.key);
+            
+            // Check for specific keys
+            if (event.key === 'Enter') {
+                alert("You pressed Enter!");
+            }
+        });
+
+        // ----------------------------------------
+        // Mouse Move & Coordinates
+        // ----------------------------------------
+        const tracker = document.getElementById('tracker');
+        
+        // Attaching to the whole window to track mouse everywhere
+        window.addEventListener('mousemove', function(event) {
+            // event.clientX and clientY give coordinates relative to the viewport
+            tracker.textContent = `Mouse: X: ${event.clientX}, Y: ${event.clientY}`;
+        });
+
+        // ----------------------------------------
+        // event.target
+        // ----------------------------------------
+        document.addEventListener('click', function(event) {
+            console.log("You clicked on an element with tag:", event.target.tagName);
+        });
+        
+        // 🎉 Great tracking!
+    </script>
+</body>
+</html>

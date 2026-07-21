@@ -1,0 +1,18 @@
+/* ==========================================
+   Example 1: External CSS
+   This file contains styles for 01_three_ways.html
+   ========================================== */
+
+/* This targets the div with class="external-style" */
+.external-style {
+    background-color: lightgreen;
+    padding: 15px;
+    border: 2px dashed green;
+    margin-top: 20px;
+}
+
+/* Let's style the paragraph inside it too! */
+.external-style p {
+    color: darkgreen;
+    font-weight: bold;
+}

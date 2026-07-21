@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Selectors</title>
+    <link rel="stylesheet" href="02_selectors.css">
+</head>
+<body>
+    <!-- ==========================================
+         Example 2: CSS Selectors
+         HTML setup to demonstrate various CSS selectors.
+         Look at 02_selectors.css to see how these are styled!
+         ========================================== -->
+
+    <!-- Element Selector targets this -->
+    <h1>CSS Selectors Demo</h1>
+
+    <!-- Class Selectors target these -->
+    <div class="box highlight">Box 1 (highlight)</div>
+    <div class="box">Box 2 (normal)</div>
+    <div class="box highlight">Box 3 (highlight)</div>
+
+    <!-- ID Selector targets this -->
+    <div id="unique-box">This is a unique box!</div>
+
+    <h2>Descendant vs Child Selectors</h2>
+    <div class="parent">
+        <p>I am a direct child.</p>
+        <div class="inner">
+            <p>I am a descendant, but NOT a direct child.</p>
+        </div>
+    </div>
+
+    <h2>Pseudo-classes</h2>
+    <a href="#" class="hover-link">Hover over me!</a>
+    
+    <ul>
+        <li>First item</li>
+        <li>Second item</li>
+        <li>Third item</li>
+    </ul>
+
+</body>
+</html>

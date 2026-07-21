@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Solution 2: Calculator</title>
+</head>
+<body>
+    <!-- ==========================================
+         Solution 2: Simple Calculator
+         ========================================== -->
+    <h1>Solution 2: Calculator</h1>
+
+    <script>
+        // 1. Ask the user for the first number and convert to Number.
+        let num1 = Number(prompt("Enter the first number:"));
+
+        // 2. Ask the user for an operator (+, -, *, /).
+        let operator = prompt("Enter an operator (+, -, *, /):");
+
+        // 3. Ask the user for the second number.
+        let num2 = Number(prompt("Enter the second number:"));
+
+        // 4. Create a variable to store the result.
+        let result;
+
+        // 5. Use an if/else if statement (or switch)
+        // Note: Using switch here as it's cleaner for exact matches
+        switch (operator) {
+            case "+":
+                result = num1 + num2;
+                break;
+            case "-":
+                result = num1 - num2;
+                break;
+            case "*":
+                result = num1 * num2;
+                break;
+            case "/":
+                // Bonus: handle division by zero
+                if (num2 === 0) {
+                    result = "Error: Cannot divide by zero!";
+                } else {
+                    result = num1 / num2;
+                }
+                break;
+            default:
+                result = "Error: Invalid operator!";
+        }
+
+        // 6. Use alert() to show the result to the user!
+        alert(`Result: ${result}`);
+        
+    </script>
+</body>
+</html>

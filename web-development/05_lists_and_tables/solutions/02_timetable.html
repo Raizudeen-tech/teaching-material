@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solution: Timetable</title>
+    <style>
+        body { font-family: sans-serif; margin: 20px; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #333; padding: 10px; text-align: center; }
+        th { background-color: #f2f2f2; }
+        .lunch { background-color: #ffe4b5; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <!-- =====================================================================
+         Solution: Weekly Class Timetable
+         This is a sample solution for Exercise 2, demonstrating tables.
+         ===================================================================== -->
+
+    <h1>Weekly Class Timetable</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <!-- Empty header for the top-left corner -->
+                <th>Time / Day</th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th>9:00 AM - 10:30 AM</th>
+                <td>Math</td>
+                <td>Science</td>
+                <td>English</td>
+                <td>Math</td>
+                <td>History</td>
+            </tr>
+            <tr>
+                <th>10:30 AM - 12:00 PM</th>
+                <td>Science</td>
+                <td>Math</td>
+                <td>Art</td>
+                <td>English</td>
+                <td>P.E.</td>
+            </tr>
+            <!-- Row spanning across all 5 days using colspan! -->
+            <tr>
+                <th>12:00 PM - 1:00 PM</th>
+                <td colspan="5" class="lunch">Lunch Break 🥪</td>
+            </tr>
+            <tr>
+                <th>1:00 PM - 2:30 PM</th>
+                <td>History</td>
+                <td>Computer Science</td>
+                <td>Math</td>
+                <td>Science</td>
+                <td>Art</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>

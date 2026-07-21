@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 04: Quiz App</title>
+    <style>
+        .question { margin-bottom: 20px; font-weight: bold; }
+        .options { margin-bottom: 20px; }
+        #result { font-size: 24px; font-weight: bold; margin-top: 20px; color: green; }
+    </style>
+</head>
+<body>
+    <!-- ==========================================
+         Exercise 4: Quiz App (Medium)
+         Instructions:
+         1. Add a submit listener to the form.
+         2. Check the value of the selected radio buttons.
+         3. Calculate the score (Q1 answer is 'Paris', Q2 is '4').
+         4. Display the score in the #result div.
+         ========================================== -->
+    <h1>Mini Quiz</h1>
+    
+    <form id="quiz-form">
+        <div class="question">1. What is the capital of France?</div>
+        <div class="options">
+            <label><input type="radio" name="q1" value="London"> London</label><br>
+            <label><input type="radio" name="q1" value="Paris"> Paris</label><br>
+            <label><input type="radio" name="q1" value="Berlin"> Berlin</label>
+        </div>
+
+        <div class="question">2. What is 2 + 2?</div>
+        <div class="options">
+            <label><input type="radio" name="q2" value="3"> 3</label><br>
+            <label><input type="radio" name="q2" value="4"> 4</label><br>
+            <label><input type="radio" name="q2" value="5"> 5</label>
+        </div>
+
+        <button type="submit">Submit Quiz</button>
+    </form>
+    
+    <div id="result"></div>
+
+    <script>
+        // YOUR CODE HERE
+        
+    </script>
+</body>
+</html>
